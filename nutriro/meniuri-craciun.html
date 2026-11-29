@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meniuri de Crăciun cu mai puține calorii | NutriRO</title>
+  <meta name="description" content="Descarcă gratuit PDF-ul cu 5 meniuri festive echilibrate, cu până la jumătate din calorii. Plus un meniu exclusiv, disponibil doar pe ddapp.store.">
+  <meta property="og:title" content="Meniuri de Crăciun cu mai puține calorii | NutriRO">
+  <meta property="og:description" content="5 meniuri festive gratuite în PDF + un meniu exclusiv pe site. Aceeași masă de sărbătoare, cu aproape jumătate din calorii.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://ddapp.store/nutriro/assets/og-nutriro.png">
+  <link rel="canonical" href="https://ddapp.store/nutriro/meniuri-craciun.html">
+  <meta property="og:url" content="https://ddapp.store/nutriro/meniuri-craciun.html">
+  <meta property="og:locale" content="ro_RO">
+  <meta property="og:site_name" content="NutriRO">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --burgundy: #8B1E1E;
+      --deep-red: #6B1515;
+      --gold: #C9A227;
+      --gold-light: #E8D48B;
+      --cream: #FDF8F0;
+      --cream-dark: #F5EDE0;
+      --dark: #1A1210;
+      --text: #2C211C;
+      --text-light: #5C4A3B;
+      --muted: #6F5B4B;
+      --foil: linear-gradient(100deg, #B8901F 0%, #F3E3A0 28%, #C9A227 50%, #F6E9B5 72%, #B8901F 100%);
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, sans-serif; background: var(--cream); color: var(--text); line-height: 1.6; }
+    .container { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+
+    /* Header */
+    header { background: var(--dark); color: var(--cream); padding: 18px 0; border-bottom: 3px solid var(--gold); position: relative; z-index: 3; }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .logo { font-size: 22px; font-weight: 600; letter-spacing: -0.3px; }
+    .logo span { color: var(--gold); }
+    .tagline { font-size: 13px; color: var(--gold-light); opacity: .9; }
+
+    /* Hero */
+    .hero {
+      background:
+        radial-gradient(ellipse 70% 55% at 50% 0%, rgba(201,162,39,.20), transparent 70%),
+        radial-gradient(ellipse 60% 50% at 50% 100%, rgba(139,30,30,.35), transparent 70%),
+        linear-gradient(160deg, #1A1210 0%, #2A1A18 50%, #1F1412 100%);
+      color: var(--cream); padding: 56px 0 64px; text-align: center; position: relative; overflow: hidden;
+    }
+    .hero::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--burgundy), var(--gold), var(--burgundy)); z-index: 2; }
+    #snow { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+    .hero .container { position: relative; z-index: 1; }
+
+    .badge { display: inline-block; background: var(--burgundy); color: #fff; font-size: 12px; font-weight: 600; letter-spacing: 1.4px; text-transform: uppercase; padding: 6px 18px; border-radius: 4px; margin-bottom: 22px; border: 1px solid rgba(232,212,139,.55); box-shadow: 0 0 22px rgba(201,162,39,.25); }
+
+    .foil { background: var(--foil); background-size: 220% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; animation: shine 7s ease-in-out infinite; }
+    @keyframes shine { 0%,100% { background-position: 0% 0; } 50% { background-position: 100% 0; } }
+
+    .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(30px, 5.4vw, 44px); font-weight: 600; line-height: 1.2; margin: 0 auto 18px; max-width: 580px; }
+    .orn { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 0 auto 20px; max-width: 260px; }
+    .orn i { flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); }
+    .orn i:last-child { background: linear-gradient(270deg, transparent, var(--gold)); }
+    .orn svg { width: 18px; height: 18px; fill: var(--gold); }
+    .hero p.hook { font-size: 16.5px; color: #EADFCB; max-width: 480px; margin: 0 auto 34px; line-height: 1.65; }
+
+    /* Gift box: invitation + the single PDF button */
+    .gift {
+      max-width: 700px; margin: 0 auto; padding: 22px 26px; border-radius: 16px; text-align: left;
+      background: linear-gradient(145deg, rgba(255,255,255,.07), rgba(255,255,255,.02));
+      border: 1px solid rgba(232,212,139,.45);
+      box-shadow: inset 0 0 0 4px rgba(26,18,16,.55), inset 0 0 0 5px rgba(201,162,39,.28), 0 18px 50px rgba(0,0,0,.35);
+      display: flex; align-items: center; justify-content: space-between; gap: 24px;
+      backdrop-filter: blur(3px);
+    }
+    .gift-text h2 { font-family: 'Playfair Display', serif; font-size: 24px; line-height: 1.2; margin-bottom: 8px; }
+    .gift-text p { font-size: 14.5px; color: #D9CBB4; line-height: 1.55; }
+
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 0 28px; border-radius: 10px; font-size: 16px; font-weight: 600; text-decoration: none; transition: transform .2s ease, box-shadow .2s ease, background .2s ease; border: none; cursor: pointer; }
+    .btn-primary { background: linear-gradient(180deg, #A32424, var(--burgundy) 60%, var(--deep-red)); color: #fff; border: 1px solid rgba(232,212,139,.7); white-space: nowrap; flex-shrink: 0; position: relative; overflow: hidden; box-shadow: 0 6px 22px rgba(139,30,30,.55), 0 0 0 0 rgba(201,162,39,.5); animation: glow 3.2s ease-in-out infinite; }
+    .btn-primary::after { content: ""; position: absolute; top: 0; left: -60%; width: 40%; height: 100%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.28), transparent); transform: skewX(-20deg); animation: sweep 5s ease-in-out infinite; }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(139,30,30,.7), 0 0 26px rgba(201,162,39,.45); }
+    .btn-primary:focus-visible, .play:focus-visible, .course-name a:focus-visible { outline: 3px solid var(--gold-light); outline-offset: 3px; }
+    @keyframes glow { 0%,100% { box-shadow: 0 6px 22px rgba(139,30,30,.55), 0 0 0 0 rgba(201,162,39,.45); } 50% { box-shadow: 0 6px 22px rgba(139,30,30,.55), 0 0 0 9px rgba(201,162,39,0); } }
+    @keyframes sweep { 0%,60% { left: -60%; } 100% { left: 130%; } }
+
+    .app-row { margin-top: 26px; }
+    .app-row small { display: block; font-size: 13px; color: #BFAF9B; margin-bottom: 10px; }
+    .play { display: inline-block; line-height: 0; border-radius: 8px; transition: transform .2s ease, filter .2s ease; }
+    .play:hover { transform: translateY(-2px); filter: drop-shadow(0 6px 14px rgba(201,162,39,.35)); }
+    .play img { height: 58px; width: auto; display: block; }
+
+    /* Menu 6 */
+    .menu-hook { text-align: center; max-width: 640px; margin: 0 auto 30px; text-wrap: balance; }
+    .menu-hook p { font-family: 'Playfair Display', serif; font-size: clamp(19px, 3.4vw, 23px); line-height: 1.45; color: var(--text); }
+    .menu-hook p strong { color: var(--deep-red); font-weight: 600; }
+    .menu-hook .arrow { display: block; margin: 14px auto 0; width: 22px; height: 22px; stroke: var(--gold); }
+    .menu-section { padding: 56px 0 44px; }
+    .menu-card { background: #fff; border-radius: 18px; padding: 34px 32px 24px; position: relative; border: 1px solid rgba(201,162,39,.7);
+      box-shadow: 0 0 0 6px var(--cream), 0 0 0 7px rgba(201,162,39,.65), 0 22px 50px rgba(107,21,21,.12); }
+    .menu-badge { display: inline-block; background: var(--burgundy); color: #fff; font-size: 11px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; padding: 5px 12px; border-radius: 4px; margin-bottom: 14px; }
+    .menu-card h2 { font-family: 'Playfair Display', serif; font-size: 30px; line-height: 1.2; color: var(--deep-red); margin-bottom: 10px; }
+    .menu-card .subtitle { font-size: 15px; color: var(--text-light); margin-bottom: 24px; line-height: 1.55; }
+
+    .course { display: grid; grid-template-columns: 112px 1fr auto; align-items: baseline; gap: 6px 14px; padding: 14px 0; border-top: 1px dashed #D4C4B0; font-size: 15px; }
+    .course.first { border-top: none; padding-top: 0; }
+    .course-type { color: var(--burgundy); font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .5px; }
+    .course-name { font-weight: 500; color: var(--text); }
+    .course-name a { color: inherit; text-decoration: none; background-image: linear-gradient(var(--gold), var(--gold)); background-size: 0 1px; background-repeat: no-repeat; background-position: 0 100%; transition: background-size .25s ease; }
+    .course-name a:hover { background-size: 100% 1px; }
+    .course-kcal { white-space: nowrap; text-align: right; }
+    .course-kcal b { color: #1d6b3a; font-weight: 600; font-size: 14px; background: #E7F4EA; padding: 2px 9px; border-radius: 99px; }
+    .course-kcal s { display: block; margin-top: 3px; font-size: 12.5px; color: var(--muted); }
+
+    .total { margin-top: 10px; padding: 16px 18px; border-radius: 12px; background: linear-gradient(145deg, #FBF3E1, #F5EAD0); border: 1px solid rgba(201,162,39,.55); display: flex; justify-content: space-between; align-items: center; gap: 14px; }
+    .total .lbl { font-size: 12px; font-weight: 600; letter-spacing: .6px; text-transform: uppercase; color: var(--text-light); }
+    .total .val { text-align: right; }
+    .total .val strong { display: block; font-family: 'Playfair Display', serif; font-size: 24px; color: var(--deep-red); line-height: 1.15; }
+    .total .val span { font-size: 13px; color: var(--muted); }
+    .total .val em { font-style: normal; font-weight: 600; color: #1d6b3a; }
+
+    /* Benefits */
+    .benefits { background: var(--cream-dark); padding: 52px 0 56px; }
+    .section-title { font-family: 'Playfair Display', serif; font-size: 27px; text-align: center; margin-bottom: 8px; color: var(--dark); }
+    .section-intro { text-align: center; color: var(--text-light); max-width: 480px; margin: 0 auto 32px; font-size: 15px; }
+    .benefits-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 560px) { .benefits-grid { grid-template-columns: 1fr 1fr; } }
+    .benefit-card { background: #fff; border-radius: 12px; padding: 20px; border: 1px solid #E8DFD0; transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+    .benefit-card:hover { transform: translateY(-3px); box-shadow: 0 12px 26px rgba(107,21,21,.10); border-color: rgba(201,162,39,.7); }
+    .benefit-card h3 { font-size: 16px; font-weight: 600; margin-bottom: 6px; color: var(--dark); display: flex; align-items: center; gap: 8px; }
+    .benefit-card p { font-size: 14px; color: var(--text-light); line-height: 1.5; }
+    .icon { width: 22px; height: 22px; background: var(--burgundy); color: #fff; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; flex-shrink: 0; }
+    .app-end { text-align: center; margin-top: 34px; }
+    .app-end .note { font-size: 13px; color: var(--muted); margin-top: 12px; }
+
+    /* Footer */
+    footer { background: var(--dark); color: #A89B8C; padding: 22px 0; font-size: 13px; text-align: center; border-top: 3px solid var(--gold); }
+    footer a { color: var(--gold-light); text-decoration: none; }
+
+    /* Fade-in */
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .8s ease, transform .8s ease; }
+    .reveal.in { opacity: 1; transform: none; }
+
+    @media (max-width: 640px) {
+      .gift { flex-direction: column; align-items: stretch; text-align: center; padding: 22px 18px; gap: 18px; }
+      .gift .btn { width: 100%; }
+      .menu-card { padding: 26px 18px 18px; }
+      .course { grid-template-columns: 1fr auto; }
+      .course-type { grid-column: 1 / -1; }
+      .tagline { display: none; }
+      .total { flex-direction: column; align-items: flex-start; }
+      .total .val { text-align: left; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .foil, .btn-primary, .btn-primary::after { animation: none; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container header-inner">
+      <a class="logo" href="./" style="color:inherit;text-decoration:none">Nutri<span>RO</span></a>
+      <div class="tagline">Are grijă cât mănânci</div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <canvas id="snow" aria-hidden="true"></canvas>
+    <div class="container">
+      <div class="badge">Crăciun 2026</div>
+      <h1 class="foil">Meniuri de Crăciun<br>cu mai puține calorii</h1>
+      <div class="orn" aria-hidden="true"><i></i><svg viewBox="0 0 24 24"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg><i></i></div>
+      <p class="hook">Descarcă gratuit PDF-ul cu 5 meniuri festive echilibrate. Plus un meniu exclusiv, disponibil doar aici.</p>
+
+      <div class="gift">
+        <div class="gift-text">
+          <h2 class="foil">Ia-ți cadoul de Crăciun</h2>
+          <p>5 meniuri complete + meniul 6, exclusiv pe site. Perfect dacă vrei o masă festivă fără să te simți vinovat a doua zi.</p>
+        </div>
+        <a href="assets/meniuri-craciun-nutriro.pdf" class="btn btn-primary" id="pdf-btn" download="Meniuri-Craciun-NutriRO.pdf">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16"/></svg>
+          Descarcă PDF-ul gratuit
+        </a>
+      </div>
+
+      <div class="app-row">
+        <small>Aplicația NutriRO · pentru Android</small>
+        <a class="play" href="https://play.google.com/store/apps/details?id=ro.calorii.calculator&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dnutriro%26utm_content%3Dcraciun" target="_blank" rel="noopener" aria-label="Descarcă NutriRO de pe Google Play"><img src="assets/google-play-ro.png" alt="Disponibil pe Google Play" width="196" height="58"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="benefits" id="app">
+    <div class="container">
+      <h2 class="section-title">De ce merită aplicația NutriRO</h2>
+      <p class="section-intro">PDF-ul este un cadou frumos. Aplicația te ajută să ții cont de ce mănânci tot anul.</p>
+
+      <div class="benefits-grid">
+        <div class="benefit-card reveal">
+          <h3><span class="icon">1</span> Urmărești ușor calorii</h3>
+          <p>Adaugi rapid mesele și vezi exact cât ai mâncat. Fără tabele complicate.</p>
+        </div>
+        <div class="benefit-card reveal">
+          <h3><span class="icon">2</span> Meniuri personalizate</h3>
+          <p>Primești sugestii adaptate obiectivului tău: menținere, deficit sau low-carb.</p>
+        </div>
+        <div class="benefit-card reveal">
+          <h3><span class="icon">3</span> Rețete românești</h3>
+          <p>Sarmale, ciorbe, fripturi – tot ce mănânci de obicei, calculat corect.</p>
+        </div>
+        <div class="benefit-card reveal">
+          <h3><span class="icon">4</span> Progres vizibil</h3>
+          <p>Vezi cum evoluează greutatea și obiceiurile tale, săptămână de săptămână.</p>
+        </div>
+      </div>
+
+      <div class="app-end">
+        <a class="play" href="https://play.google.com/store/apps/details?id=ro.calorii.calculator&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dnutriro%26utm_content%3Dcraciun" target="_blank" rel="noopener" aria-label="Descarcă NutriRO de pe Google Play"><img src="assets/google-play-ro.png" alt="Disponibil pe Google Play" width="196" height="58"></a>
+        <p class="note">Gratuit · Fără cont obligatoriu la început</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu-section">
+    <div class="container reveal">
+      <div class="menu-card">
+        <div class="menu-badge">Doar pe site</div>
+        <h2>Meniul 6 · Tradiția, reinterpretată</h2>
+        <p class="subtitle">Cinci feluri din bucătăria românească, refăcute NutriRO. Aceeași masă de sărbătoare, cu aproape jumătate din calorii.</p>
+
+        <div class="course first">
+          <span class="course-type">Aperitiv</span>
+          <span class="course-name"><a href="traditionale/virsli-de-casa-hunedoara-alba.html">Virșli de casă</a></span>
+          <span class="course-kcal"><b>183 kcal</b><s>în loc de 309</s></span>
+        </div>
+        <div class="course">
+          <span class="course-type">Salată</span>
+          <span class="course-name"><a href="traditionale/salata-cezar-tip-restaurant.html">Salată Cezar light cu pui</a></span>
+          <span class="course-kcal"><b>227 kcal</b><s>în loc de 341</s></span>
+        </div>
+        <div class="course">
+          <span class="course-type">Ciorbă</span>
+          <span class="course-name"><a href="traditionale/ciorba-de-porc-cu-ou.html">Ciorbă de porc cu ou</a></span>
+          <span class="course-kcal"><b>205 kcal</b><s>în loc de 390</s></span>
+        </div>
+        <div class="course">
+          <span class="course-type">Fel principal</span>
+          <span class="course-name"><a href="traditionale/gasca-cu-varza-murata.html">Gâscă cu varză murată</a></span>
+          <span class="course-kcal"><b>283 kcal</b><s>în loc de 623</s></span>
+        </div>
+        <div class="course">
+          <span class="course-type">Desert</span>
+          <span class="course-name"><a href="traditionale/chec-marmorat-cu-nuca.html">Chec proteic cu lămâie</a></span>
+          <span class="course-kcal"><b>160 kcal</b><s>în loc de 376</s></span>
+        </div>
+
+        <div class="total">
+          <span class="lbl">Toată masa,<br>de persoană</span>
+          <span class="val"><strong>1.058 kcal</strong><span>în loc de 2.039 kcal · <em>−48%</em></span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p><a href="https://ddapp.store">ddapp.store</a> · NutriRO · Are grijă cât mănânci</p>
+    </div>
+  </footer>
+
+<script>
+(function () {
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Fade-in on scroll
+  var els = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    els.forEach(function (el) { io.observe(el); });
+  } else { els.forEach(function (el) { el.classList.add('in'); }); }
+
+  // Fine snowfall (white and soft gold, no colored dots)
+  var c = document.getElementById('snow');
+  if (!c || reduce) return;
+  var ctx = c.getContext('2d'), w, h, flakes = [], dpr = Math.min(window.devicePixelRatio || 1, 2);
+  function size() {
+    var r = c.getBoundingClientRect(); w = r.width; h = r.height;
+    c.width = w * dpr; c.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var n = Math.round(Math.min(70, w / 14));
+    while (flakes.length < n) flakes.push(make(true));
+    flakes.length = n;
+  }
+  function make(rand) {
+    return { x: Math.random() * w, y: rand ? Math.random() * h : -6, r: Math.random() * 1.6 + .5,
+             v: Math.random() * .5 + .25, d: Math.random() * Math.PI * 2, gold: Math.random() < .22 };
+  }
+  var running = true;
+  function tick() {
+    if (!running) return;
+    ctx.clearRect(0, 0, w, h);
+    for (var i = 0; i < flakes.length; i++) {
+      var f = flakes[i];
+      f.y += f.v; f.d += .008; f.x += Math.sin(f.d) * .35;
+      if (f.y > h + 6) flakes[i] = make(false);
+      ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 6.283);
+      ctx.fillStyle = f.gold ? 'rgba(232,212,139,.75)' : 'rgba(255,255,255,.7)';
+      ctx.fill();
+    }
+    requestAnimationFrame(tick);
+  }
+  document.addEventListener('visibilitychange', function () { running = !document.hidden; if (running) tick(); });
+  window.addEventListener('resize', size);
+  size(); tick();
+})();
+</script>
+</body>
+</html>
