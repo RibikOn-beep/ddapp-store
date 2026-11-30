@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap"/>
   <link rel="stylesheet" href="../assets/bara.css?v=3"/>
-  <link rel="stylesheet" href="../assets/lista.css?v=4"/>
+  <link rel="stylesheet" href="../assets/lista.css?v=5"/>
   <script>if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)document.documentElement.classList.add('ecran')</script>
 </head>
 <body>
@@ -96,7 +96,6 @@
         <p class="lc-nota">Condimentele și ce se folosește puțin, fără cantități. Bifează ce ai; ce rămâne nebifat cumperi.</p>
         <div data-lc-acasa></div>
       </section>
-      <p class="lc-goleste"><button type="button" data-lc-goleste>Golește lista</button></p>
     </main>
     <aside class="lc-side">
       <section class="lc-box">
@@ -109,6 +108,8 @@
           <button type="button" class="lc-btn lc-btn-alb" data-lc-text>Trimite ca text</button>
           <button type="button" class="lc-btn lc-btn-alb" data-lc-copiaza>Copiază textul</button>
           <button type="button" class="lc-btn lc-btn-alb" data-lc-link>Trimite linkul listei</button>
+          <!-- LISTA-STERGE-01 (machetă aprobată de Dorel, 30 nov 2026): „Golește lista” de sub listă trecea neobservat pe telefon -->
+          <button type="button" class="lc-btn lc-btn-alb lc-btn-sterge" data-lc-goleste>Șterge lista</button>
         </div>
         <p class="lc-nota">Textul merge în WhatsApp, Google Keep sau Notițe. Linkul deschide aceeași listă, cu bife, pe alt telefon.</p>
         <div class="lc-qr" data-lc-qr hidden>
@@ -149,6 +150,6 @@
 </div>
 <script>(function(){var ds=[].slice.call(document.querySelectorAll('.nb-drop'));if(!ds.length)return;ds.forEach(function(d){d.addEventListener('toggle',function(){if(d.open)ds.forEach(function(o){if(o!==d)o.open=false})})});document.addEventListener('click',function(e){ds.forEach(function(d){if(d.open&&(!d.contains(e.target)||e.target.closest('.nb-menu a')))d.open=false})});document.addEventListener('keydown',function(e){if(e.key==='Escape')ds.forEach(function(d){d.open=false})})})();</script>
 <script>(function(){function n(){var k=0;try{var o=JSON.parse(localStorage.getItem('nutriro-lista')||'null');if(o)k=(o.r||[]).length+(o.x||[]).length}catch(e){}document.querySelectorAll('[data-lista-nr]').forEach(function(b){b.textContent=k;b.hidden=!k})}n();addEventListener('storage',n);addEventListener('nutriro-lista',n);addEventListener('pageshow',n)})();</script>
-<script src="../assets/lista.js?v=4" defer></script>
+<script src="../assets/lista.js?v=5" defer></script>
 </body>
 </html>
