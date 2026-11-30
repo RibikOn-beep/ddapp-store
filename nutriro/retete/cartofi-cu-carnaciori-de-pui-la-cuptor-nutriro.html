@@ -30,13 +30,26 @@
 <header class="nb"><div class="nb-in">
   <a href="../" class="nb-logo"><img src="../../logo.png" alt="" width="36" height="36"/><b>Nutri<span>RO</span></b></a>
   <div class="nb-nav" role="navigation" aria-label="Meniu">
-    <a href="../retete/" class="act" aria-current="page">Rețete</a>
+    <details class="nb-drop act"><summary>Rețete</summary>
+      <div class="nb-menu">
+        <a href="../retete/" class="act" aria-current="page">Rețete</a>
+        <a href="../traditionale/">Rețete tradiționale</a>
+        <a href="../retete/de-post.html">Rețete de post</a>
+      </div>
+    </details>
     <a href="../retete/ce-gatesc-cu-ce-am.html">Ce gătesc?</a>
-    <a href="../traditionale/">Tradiționale</a>
-    <a href="../retete/de-post.html">De post</a>
     <a href="../calorii-mancare-romaneasca.html">Câte calorii are…</a>
     <a href="../calculator-calorii.html">Calculator</a>
-    <a href="../meniuri-craciun.html">Vă oferim</a>
+    <details class="nb-drop"><summary>De sezon</summary>
+      <div class="nb-menu">
+        <a href="../meniu-craciun-ca-la-bunica.html">Meniu de Crăciun „Ca la bunica”</a>
+      </div>
+    </details>
+    <details class="nb-drop"><summary>Oferta</summary>
+      <div class="nb-menu">
+        <a href="../meniuri-craciun.html">Oferta de Crăciun</a>
+      </div>
+    </details>
     <details class="nb-drop"><summary>Despre NutriRO</summary>
       <div class="nb-menu">
         <a href="../#functii">Funcții</a>
@@ -199,7 +212,7 @@
   </div>
   <p class="nb-copy">© 2026 NutriRO · D.D. · Toate drepturile rezervate · Făcut în România</p>
 </div>
-<script>(function(){var d=document.querySelector('.nb-drop');if(!d)return;document.addEventListener('click',function(e){if(d.open&&(!d.contains(e.target)||e.target.closest('.nb-menu a')))d.open=false});document.addEventListener('keydown',function(e){if(e.key==='Escape')d.open=false})})();</script>
+<script>(function(){var ds=[].slice.call(document.querySelectorAll('.nb-drop'));if(!ds.length)return;ds.forEach(function(d){d.addEventListener('toggle',function(){if(d.open)ds.forEach(function(o){if(o!==d)o.open=false})})});document.addEventListener('click',function(e){ds.forEach(function(d){if(d.open&&(!d.contains(e.target)||e.target.closest('.nb-menu a')))d.open=false})});document.addEventListener('keydown',function(e){if(e.key==='Escape')ds.forEach(function(d){d.open=false})})})();</script>
 <script>(function(){function n(){var k=0;try{var o=JSON.parse(localStorage.getItem('nutriro-lista')||'null');if(o)k=(o.r||[]).length+(o.x||[]).length}catch(e){}document.querySelectorAll('[data-lista-nr]').forEach(function(b){b.textContent=k;b.hidden=!k})}n();addEventListener('storage',n);addEventListener('nutriro-lista',n);addEventListener('pageshow',n)})();</script>
 <script src="../assets/reteta.js?v=12" defer></script>
 </body>
