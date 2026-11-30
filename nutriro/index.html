@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700;800&display=swap"/>
-  <link rel="stylesheet" href="assets/bara.css?v=3"/>
+  <link rel="stylesheet" href="assets/bara.css?v=4"/>
   <link rel="icon" type="image/png" href="../favicon.png"/>
   <style>
     :root {
@@ -582,12 +582,45 @@
     .premium-section { background: #fff; }
     .badge-premium, .premium-badge { border-color: rgba(138,90,0,0.30); }
     .calc-card { background: #DDF5E6; }
+    /* CENTRARE-01 (cerere Dorel, 30 nov 2026): etichetele și titlurile secțiunilor, pe mijloc. Pe telefon (sub 769 px,
+       unde prima secțiune e pe o singură coloană) se centrează și eticheta „Disponibilă pe Google Play”, titlul,
+       butoanele și cifrele 1.300+ / 10.000+. Pe calculator prima secțiune rămâne pe stânga, lângă poza telefonului. */
+    .section-label, .section-title, .section-sub, .premium-title { text-align: center; }
+    .section-sub { margin-left: auto; margin-right: auto; }
+    .tabs-row { justify-content: center; }
+    @media (max-width: 768px) {
+      .hero-left { text-align: center; }
+      .hero-actions, .hero-stats { justify-content: center; }
+    }
   </style>
 </head>
 <body>
 
 <!-- BARA:START -->
 <header class="nb"><div class="nb-in">
+  <button type="button" class="nb-burger" aria-label="Meniu" aria-expanded="false" aria-controls="nb-panou"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="nb-b-3" d="M4 7h16M4 12h16M4 17h16"/><path class="nb-b-x" d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <nav class="nb-panou" id="nb-panou" aria-label="Meniu" hidden>
+    <div class="nb-p-tit">Rețete</div>
+    <a href="retete/" class="nb-p-sub">Rețete</a>
+    <a href="traditionale/" class="nb-p-sub">Rețete tradiționale</a>
+    <a href="retete/de-post.html" class="nb-p-sub">Rețete de post</a>
+    <div class="nb-p-sep"></div>
+    <a href="retete/ce-gatesc-cu-ce-am.html" class="nb-p-a">Ce gătesc?</a>
+    <a href="calorii-mancare-romaneasca.html" class="nb-p-a">Câte calorii are…</a>
+    <a href="calculator-calorii.html" class="nb-p-a">Calculator</a>
+    <div class="nb-p-sep"></div>
+    <div class="nb-p-tit">De sezon</div>
+    <a href="meniu-craciun-ca-la-bunica.html" class="nb-p-sub">Meniu de Crăciun „Ca la bunica”</a>
+    <div class="nb-p-tit">Oferta</div>
+    <a href="meniuri-craciun.html" class="nb-p-sub">Oferta de Crăciun</a>
+    <div class="nb-p-sep"></div>
+    <div class="nb-p-tit">Despre NutriRO</div>
+    <a class="nb-p-sub" href="./#functii">Funcții</a>
+    <a class="nb-p-sub" href="./#pentru-tine">Pentru tine</a>
+    <a class="nb-p-sub" href="./#premium">Premium</a>
+    <a class="nb-p-sub" href="manual.html">Manual</a>
+    <a class="nb-p-sub" href="#contact">Contact</a>
+  </nav>
   <a href="./" class="nb-logo"><img src="../logo.png" alt="" width="36" height="36"/><b>Nutri<span>RO</span></b></a>
   <div class="nb-nav" role="navigation" aria-label="Meniu">
     <details class="nb-drop"><summary>Rețete</summary>
@@ -1109,6 +1142,7 @@
   </div>
   <p class="nb-copy">© 2026 NutriRO · D.D. · Toate drepturile rezervate · Făcut în România</p>
 </div>
+<script>(function(){var b=document.querySelector('.nb-burger'),p=document.getElementById('nb-panou');if(!b||!p)return;function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');b.classList.toggle('nb-deschis',o)}b.addEventListener('click',function(e){e.stopPropagation();set(p.hidden)});document.addEventListener('click',function(e){if(!p.hidden&&(!p.contains(e.target)||e.target.closest('a')))set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();</script>
 <script>(function(){var ds=[].slice.call(document.querySelectorAll('.nb-drop'));if(!ds.length)return;ds.forEach(function(d){d.addEventListener('toggle',function(){if(d.open)ds.forEach(function(o){if(o!==d)o.open=false})})});document.addEventListener('click',function(e){ds.forEach(function(d){if(d.open&&(!d.contains(e.target)||e.target.closest('.nb-menu a')))d.open=false})});document.addEventListener('keydown',function(e){if(e.key==='Escape')ds.forEach(function(d){d.open=false})})})();</script>
 <script>(function(){function n(){var k=0;try{var o=JSON.parse(localStorage.getItem('nutriro-lista')||'null');if(o)k=(o.r||[]).length+(o.x||[]).length}catch(e){}document.querySelectorAll('[data-lista-nr]').forEach(function(b){b.textContent=k;b.hidden=!k})}n();addEventListener('storage',n);addEventListener('nutriro-lista',n);addEventListener('pageshow',n)})();</script>
 <!-- SUBSOL:END -->
