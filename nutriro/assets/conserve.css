@@ -123,7 +123,7 @@ a { color: var(--green); }
 .talger b { font-family: var(--display); font-size: 38px; line-height: 1; display: block; margin-top: 10px; }
 .talger small { color: var(--muted); font-size: 13.5px; }
 .talger.clasic b { color: var(--cl); }
-.talger.light b { color: var(--green); }
+.talger.nutriro b { color: var(--green); }
 .talger .nume { font-weight: 700; color: var(--ink); font-size: 15px; margin-top: 6px; }
 .verdict { text-align: center; padding-bottom: 46px; }
 .verdict .proc { font-family: var(--display); font-size: 46px; color: var(--green); line-height: 1; }
