@@ -72,6 +72,8 @@ a { color: var(--green); }
 .et-kcal { display: inline-flex; align-items: baseline; gap: 5px; }
 .et-kcal b { font-family: var(--display); font-size: 34px; color: var(--green); line-height: 1; }
 .et-kcal span { font-size: 13px; color: var(--muted); }
+.et-prot { font-size: 13.5px; color: var(--ink2); margin-top: 4px; }
+.et-prot b { color: #3D6FB0; font-size: 15px; }
 .et-comp { margin: 10px auto 0; display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 13px; flex-wrap: wrap; }
 .et-comp .proc { background: var(--mint-soft); color: var(--green); font-weight: 800; border-radius: 8px; padding: 2px 8px; font-size: 14px; }
 .et-comp s { color: var(--muted); }
@@ -122,19 +124,23 @@ a { color: var(--green); }
 .talger .vas { height: 190px; display: flex; align-items: flex-end; justify-content: center; }
 .talger b { font-family: var(--display); font-size: 38px; line-height: 1; display: block; margin-top: 10px; }
 .talger small { color: var(--muted); font-size: 13.5px; }
-.talger.clasic b { color: var(--cl); }
+.talger.clasic b { color: #C0321A; }
 .talger.nutriro b { color: var(--green); }
 .talger .nume { font-weight: 700; color: var(--ink); font-size: 15px; margin-top: 6px; }
 .verdict { text-align: center; padding-bottom: 46px; }
 .verdict .proc { font-family: var(--display); font-size: 46px; color: var(--green); line-height: 1; }
 .verdict small { display: block; color: var(--muted); font-size: 13px; max-width: 150px; margin: 6px auto 0; }
+.verdict .prot { font-family: var(--display); font-size: 22px; color: var(--green); line-height: 1.1; margin-top: 14px; max-width: 170px; }
 .bare { margin-top: 22px; display: grid; gap: 10px; }
 .bara { display: grid; grid-template-columns: 120px 1fr 1fr; gap: 12px; align-items: center; font-size: 14px; }
 .bara .nume-b { font-weight: 600; color: var(--ink); }
 .pista { height: 12px; border-radius: 99px; background: #F0F3EF; position: relative; overflow: hidden; }
 .pista i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 99px; }
-.pista.cl i { background: var(--cl); }
-.pista.li i { background: var(--green); }
+/* verde = mai bine, roșu = mai rău (Dorel, 1 dec 2026): calorii, carbohidrați, grăsimi — mai mult e roșu; proteine — mai mult e verde */
+.pista i.verde { background: #1FA75A; }
+.pista i.rosu { background: #D63A1F; }
+.bara .val.verde b { color: #146B3A; }
+.bara .val.rosu b { color: #C0321A; }
 .bara .val { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
 .portie { margin-top: 18px; background: #F3EEF6; border-radius: 14px; padding: 12px 16px; font-size: 15px; color: var(--ink); }
 .doua { display: grid; grid-template-columns: 1.15fr 1fr; gap: 22px; margin-top: 22px; }
@@ -150,7 +156,14 @@ a { color: var(--green); }
 .ingr li.luat .bif::after { content: '✓'; color: #fff; font-size: 13px; font-weight: 800; }
 .ingr li.luat .ce { text-decoration: line-through; color: var(--muted); }
 .ingr .cant { font-family: var(--display); font-weight: 800; color: var(--c, var(--green)); min-width: 82px; }
-.ies { margin-top: 14px; background: color-mix(in srgb, var(--c, var(--green)) 10%, #fff); border-radius: 12px; padding: 10px 14px; font-size: 15px; color: var(--ink); }
+.ies { margin-top: 14px; background: color-mix(in srgb, var(--c, var(--green)) 8%, #fff); border-radius: 14px; padding: 12px 14px 14px; color: var(--ink); }
+.ies-t { font-size: 15px; margin-bottom: 10px; }
+.ies-desen { display: flex; align-items: flex-end; justify-content: center; gap: 10px; flex-wrap: wrap; }
+.ies-b { display: flex; flex-direction: column; align-items: center; text-align: center; min-width: 92px; }
+.ies-b svg { filter: drop-shadow(0 6px 8px rgba(16,35,26,.2)); }
+.ies-b b { font-family: var(--display); font-size: 17px; color: var(--ink); margin-top: 4px; line-height: 1.15; }
+.ies-b span { font-size: 13px; color: var(--muted); }
+.ies-sau { align-self: center; font-size: 13px; font-weight: 700; color: var(--muted); padding-bottom: 30px; }
 .nutri { background: var(--hartie); border: 2px solid var(--ink); border-radius: 6px; padding: 14px 16px; font-size: 14.5px; color: var(--ink); }
 .nutri h3 { font-family: var(--display); font-size: 21px; border-bottom: 8px solid var(--ink); padding-bottom: 4px; margin-bottom: 4px; }
 .nutri .r { display: grid; grid-template-columns: 1fr 74px 86px; padding: 6px 0; border-bottom: 1px solid #CFC5B0; }
