@@ -12,10 +12,29 @@ Antrenor (abonament separat): secțiune pentru antrenori, care urmăresc calorii
 
 - [NutriRO, pagina principală](https://ddapp.store/nutriro/)
 - [Google Play](https://play.google.com/store/apps/details?id=ro.calorii.calculator)
+- [Manualul de utilizare](https://ddapp.store/nutriro/manual.html)
+
+## Rețete și unelte pe site
+
+- [Rețete românești cu calorii pe porție](https://ddapp.store/nutriro/retete/): aproape 1.200 de rețete din aplicație, fiecare cu calorii, proteine, grăsimi, carbohidrați (fără fibre) și fibre pe porție
+- [Rețete tradiționale românești: câte calorii au](https://ddapp.store/nutriro/traditionale/)
+- [Conserve de casă, cu calorii la 100 g](https://ddapp.store/nutriro/conserve/)
+- [Ce gătesc cu ce am în frigider?](https://ddapp.store/nutriro/retete/ce-gatesc-cu-ce-am.html): alegi ingredientele pe care le ai și primești rețete, ordonate după câte îți lipsesc
+- [Lista de cumpărături](https://ddapp.store/nutriro/retete/lista-de-cumparaturi.html): pui rețete în listă și primești ingredientele adunate
+- [Calculator calorii pe zi](https://ddapp.store/nutriro/calculator-calorii.html)
+
+## Câte calorii au felurile românești
+
 - [Calorii în mâncarea românească: clasic și light](https://ddapp.store/nutriro/calorii-mancare-romaneasca.html)
 - [Câte calorii au sarmalele](https://ddapp.store/nutriro/calorii-sarmale.html)
 - [Câte calorii are ciorba de burtă](https://ddapp.store/nutriro/calorii-ciorba-de-burta.html)
+- [Câte calorii are ciorba de perișoare](https://ddapp.store/nutriro/calorii-ciorba-de-perisoare.html)
 - [Câte calorii au papanașii](https://ddapp.store/nutriro/calorii-papanasi.html)
-- [Manualul de utilizare](https://ddapp.store/nutriro/manual.html)
+- [Câte calorii are cozonacul](https://ddapp.store/nutriro/calorii-cozonac.html)
+
+## Sărbători
+
+- [Meniuri de Crăciun cu mai puține calorii](https://ddapp.store/nutriro/meniuri-craciun.html)
+- [Meniu de Crăciun „Ca la bunica”: 6 feluri, 884 kcal](https://ddapp.store/nutriro/meniu-craciun-ca-la-bunica.html)
 
 Contact: nutriro2026@gmail.com
