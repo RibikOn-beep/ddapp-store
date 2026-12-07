@@ -36,6 +36,8 @@
   function virgula(n) { return String(Math.round(n * 100) / 100).replace('.', ','); }
   function cantitate(q, u) {
     if (u === 'buc') return Math.max(1, Math.ceil(q - 0.1)) + ' buc';
+    // lămâi și lime (aprobat Dorel, 7 dec 2026): strict în sus la bucată, fără toleranța ouălor
+    if (u === 'bucs') return Math.max(1, Math.ceil(q - 1e-9)) + ' buc';
     var r = q < 10 ? sus(q, 1) : q < 100 ? sus(q, 5) : q < 250 ? sus(q, 10) : q < 1000 ? sus(q, 50) : sus(q, 100);
     if (r >= 1000) return virgula(r / 1000) + (u === 'ml' ? ' l' : ' kg');
     return r + ' ' + u;
