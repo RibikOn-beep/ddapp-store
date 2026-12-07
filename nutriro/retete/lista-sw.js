@@ -1,6 +1,6 @@
 /* Lista de cumpărături NutriRO: copia de pe telefon (generat de genereaza_retete.py, nu se scrie de mână). */
-var CACHE = 'nutriro-lista-6-b61c55c671';
-var FISIERE = ["lista-de-cumparaturi.html", "lista-manifest.json", "lista-date.json?v=b61c55c671", "../assets/lista.js?v=6", "../assets/lista.css?v=6", "../assets/bara.css?v=5", "../assets/lista-192.png", "../assets/logo-buton.png", "../../logo.png", "../../favicon.png"];
+var CACHE = 'nutriro-lista-6-ee56ce26a5';
+var FISIERE = ["lista-de-cumparaturi.html", "lista-manifest.json", "lista-date.json?v=ee56ce26a5", "../assets/lista.js?v=6", "../assets/lista.css?v=6", "../assets/bara.css?v=5", "../assets/lista-192.png", "../assets/logo-buton.png", "../../logo.png", "../../favicon.png"];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) {
     return Promise.all(FISIERE.map(function (f) { return c.add(f).catch(function () {}); }));
