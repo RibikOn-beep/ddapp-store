@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://ddapp.store/nutriro/</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/calorii-mancare-romaneasca.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/calorii-mancare-romaneasca.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/calorii-sarmale.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/calorii-ciorba-de-burta.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/calorii-papanasi.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -9,7 +9,7 @@
   <url><loc>https://ddapp.store/nutriro/calorii-cozonac.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/meniu-craciun-ca-la-bunica.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/calculator-calorii.html</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/retete/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/alivenci-moldovenesti-reinterpretate.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/amestec-de-seminte-magnesium-mix-de-post.html</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ardei-copt-cu-branza-telemea-si-ou.html</loc><lastmod>2026-11-28</lastmod></url>
@@ -93,9 +93,15 @@
   <url><loc>https://ddapp.store/nutriro/retete/bomboane-cu-afine-si-iaurt-invelite-in-ciocolata.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/bomboane-proteice-cu-unt-de-arahide.html</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/bombonele-de-cocos-si-zmeura-de-post.html</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/bors-cu-carne-de-gaina.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/bors-cu-carne-de-porc-si-cartofi.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/bors-de-bureti-cu-prune-proaspete-si-boia-afumata.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/bors-de-cartofi-dres-cu-iaurt-grecesc-smantana-usoara-si-ou.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/bors-de-mazare-si-fasole-verde-cu-crutoane-crocante-la-cuptor.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/bors-de-mazare-verde-cu-cartofi-si-verdeturi-aromate.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/bors-de-peste-ca-la-delta.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/bors-de-peste-nutriro.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/bors-moldovenesc-de-fasole-boabe-si-legume.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/bors-moldovenesc-de-pui-cu-legume.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/branza-camembert-coapta.html</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/branza-cottage-cu-ou-si-legume-la-cuptor.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -209,7 +215,7 @@
   <url><loc>https://ddapp.store/nutriro/retete/castraveti-cu-hummus-proteic-de-post.html</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/castraveti-cu-somon-si-crema-de-branza.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/catei-de-usturoi-copti-cu-branza-de-capra.html</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/retete/ce-gatesc-cu-ce-am.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/ce-gatesc-cu-ce-am.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ceapa-rosie-murata-rapid-quick-pickled-red-onion-de-post.html</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/chec-cu-faina-de-migdale-si-portocale.html</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/chec-de-pui-terina-cu-masline.html</loc><lastmod>2026-11-28</lastmod></url>
@@ -245,7 +251,7 @@
   <url><loc>https://ddapp.store/nutriro/retete/chifle-proteice-fara-faina-flourless-protein-buns.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/chifle-proteice-pufoase-cu-fulgi-de-ovaz-si-iaurt.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/chiftele-de-broccoli-cu-cascaval.html</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/retete/chiftele-de-curcan-la-cuptor.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/chiftele-de-curcan-la-cuptor.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/chiftele-de-curcan-low-carb.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/chiftele-de-porc-cu-dovlecel.html</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/chiftele-din-carne-slaba-de-porc-la-cuptor-cu-sos-de-rosii.html</loc><lastmod>2026-11-28</lastmod></url>
@@ -316,7 +322,7 @@
   <url><loc>https://ddapp.store/nutriro/retete/ciorba-radauteana-low-carb.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ciorba-radauteana-nutriro-low-calories-high-protein.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ciorba-taraneasca-de-pui-cu-iaurt.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/retete/ciorbe-si-supe.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/ciorbe-si-supe.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ciulama-de-pui-nutriro.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ciuperci-la-tigaie-cu-usturoi-de-post.html</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ciuperci-umplute-cu-branza-si-slanina.html</loc><lastmod>2026-11-26</lastmod></url>
@@ -413,7 +419,7 @@
   <url><loc>https://ddapp.store/nutriro/retete/curry-de-naut-si-pui-cu-garam-masala.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/curry-thai-de-linte-rosie-si-legume-la-cuptor-cu-lapte-de-cocos-light-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/cuscus-cu-legume-coapte-si-lamaie-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/retete/de-post.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/de-post.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/desert-cremos-cu-iaurt-grecesc-unt-de-arahide-si-ciocolata.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/desert-cremos-in-stil-reese-s-iaurt-unt-de-arahide-ciocolata.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/desert-inghetat-cu-banana-ciocolata-si-capsuni-3-ingrediente.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -997,7 +1003,7 @@
   <url><loc>https://ddapp.store/nutriro/retete/prajiturele-cu-miere-pentru-botez.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/prajituri-dulci-de-cartofi-sweet-tasting-potato-cakes.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/pranz-usor-pentru-picnic-easy-picnic-lunch.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/retete/pranz.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/pranz.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/praz-cu-masline-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/prepelite-la-cuptor-cu-cimbru.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/pudding-low-carb-de-vinete-cu-branza-si-ou.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -1037,10 +1043,10 @@
   <url><loc>https://ddapp.store/nutriro/retete/pulpe-de-pui-la-cuptor-cu-za-atar-si-rodie.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/pulpe-de-pui-la-cuptor-in-hartie-de-copt.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/quesadilla-vegana-cu-fasole-si-legume-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/retete/retete-cu-multe-proteine.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/retete-cu-multe-proteine.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/retete-de-casa.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/retete-de-sarbatori.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/retete/retete-rapide.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/retete-rapide.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/retete-regionale.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/rulada-cu-mere-cu-aluat-dospit.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/rulada-de-cartofi-cu-carne-tocata-ou-si-cascaval-nutriro.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -1130,6 +1136,7 @@
   <url><loc>https://ddapp.store/nutriro/retete/supa-acra-cu-zeama-de-varza-murata.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-aurie-de-chimen-cu-crutoane-proteice-de-ou-si-legume-aromate.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-aurie-de-pui-cu-legume-turmeric-si-taietei-fini.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-crema-de-branza-nutriro.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-crema-de-dovleac-cu-seminte-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-crema-de-dovlecei-cu-menta-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-crema-de-linte-ca-in-dobrogea-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -1236,7 +1243,7 @@
   <url><loc>https://ddapp.store/nutriro/traditionale/ciulama-de-pui.html</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/traditionale/coltunasi-cu-urda-si-marar-bucovina.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/traditionale/gasca-cu-varza-murata.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/traditionale/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/traditionale/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/traditionale/lichiu-sasesc-cu-magiun-de-prune-si-nuca.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/traditionale/lipii-cu-dovlecei.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/traditionale/mere-coapte-umplute-cu-ovaz-si-nuca.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -1250,6 +1257,7 @@
   <url><loc>https://ddapp.store/nutriro/traditionale/salam-de-biscuiti-vegan-cu-nuci-si-stafide-fara-coacere.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/traditionale/salata-cezar-tip-restaurant.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/traditionale/sarmale-traditionale-cu-carne-de-porc.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/traditionale/supa-crema-de-branza.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/traditionale/virsli-de-casa-hunedoara-alba.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/traditionale/zama-de-moare-cu-afumatura-si-prune-uscate.html</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/conserve/gem-de-capsune.html</loc><lastmod>2026-12-01</lastmod></url>
