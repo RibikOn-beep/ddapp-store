@@ -55,35 +55,42 @@
   }
   var POST = postAzi();
 
-  // ── cardul: simbolul felului pe o bandă deschisă (aceeași regulă ca simbol() din genereaza_retete.py) ──
+  // ── cardul: fotografia felului (assets/ce-gatesc/<cheie>.webp) sau, cât lipsește, simbolul; aceeași regulă ca fel_cg()
+  //    din genereaza_retete.py. Pozele existente vin în data-img, scris de generator. ──
+  var IMG = {};
+  (rad.getAttribute('data-img') || '').split(',').forEach(function (k) { if (k) IMG[k] = 1; });
+  var VIMG = rad.getAttribute('data-v') || '1';
   function are(w, lista) { return lista.some(function (x) { return w[x]; }); }
-  var SIMBOLURI = [
-    [function (w, r) { return r[8] === 'supe_ciorbe'; }, '🥣'], [function (w, r) { return r[7] === 'desert' || r[8] === 'deserturi'; }, '🍰'],
-    [function (w, r) { return r[8] === 'salate' || w.salata; }, '🥗'], [function (w) { return w.creveti; }, '🦐'],
-    [function (w) { return are(w, ['peste', 'cod', 'somon', 'ton', 'macrou', 'pastrav', 'hering', 'crap', 'salau', 'dorada', 'biban', 'hamsii']); }, '🐟'],
-    [function (w) { return are(w, ['sarmale', 'sarmalute']); }, '🥬'], [function (w) { return w.pizza; }, '🍕'],
-    [function (w) { return are(w, ['paste', 'spaghete', 'tagliatelle', 'lasagna', 'penne', 'macaroane', 'taitei', 'fusilli']); }, '🍝'],
-    [function (w, r) { return r[5].indexOf('s') < 0 && are(w, ['pui', 'curcan']); }, '🍗'],
-    [function (w, r) { return r[5].indexOf('s') < 0 && r[5].indexOf('m') >= 0; }, '🥩'],
-    [function (w) { return are(w, ['cartofi', 'cartof']); }, '🥔'],
-    [function (w) { return are(w, ['omleta', 'oua', 'ou', 'ochiuri', 'frittata', 'shakshuka']); }, '🍳'],
-    [function (w) { return are(w, ['mamaliga', 'mamaliguta', 'polenta']); }, '🌽'],
-    [function (w) { return are(w, ['fasole', 'linte', 'naut', 'mazare', 'iahnie']); }, '🍲'],
-    [function (w) { return are(w, ['ciuperci', 'pleurotus', 'champignon']); }, '🍄'],
-    [function (w, r) { return r[7] === 'mic_dejun'; }, '☕'], [function (w, r) { return r[7] === 'gustare' || r[8] === 'gustari'; }, '🥪'],
-    [function (w, r) { return r[5].indexOf('s') >= 0 || r[5].indexOf('v') >= 0; }, '🥦']
+  var FELURI = [
+    [function (w, r) { return r[8] === 'supe_ciorbe'; }, 'ciorba'], [function (w, r) { return r[7] === 'desert' || r[8] === 'deserturi'; }, 'desert'],
+    [function (w, r) { return r[8] === 'salate' || w.salata; }, 'salata'],
+    [function (w) { return are(w, ['peste', 'cod', 'somon', 'ton', 'macrou', 'pastrav', 'hering', 'crap', 'salau', 'dorada', 'biban', 'hamsii', 'creveti']); }, 'peste'],
+    [function (w) { return are(w, ['sarmale', 'sarmalute']); }, 'sarmale'],
+    [function (w) { return are(w, ['paste', 'spaghete', 'tagliatelle', 'lasagna', 'penne', 'macaroane', 'taitei', 'fusilli']); }, 'paste'],
+    [function (w, r) { return r[5].indexOf('s') < 0 && are(w, ['pui', 'curcan']); }, 'pui'],
+    [function (w, r) { return r[5].indexOf('s') < 0 && r[5].indexOf('m') >= 0; }, 'carne'],
+    [function (w) { return are(w, ['cartofi', 'cartof']); }, 'cartofi'],
+    [function (w) { return are(w, ['omleta', 'oua', 'ou', 'ochiuri', 'frittata', 'shakshuka']); }, 'oua'],
+    [function (w) { return are(w, ['mamaliga', 'mamaliguta', 'polenta']); }, 'mamaliga'],
+    [function (w) { return are(w, ['fasole', 'linte', 'naut', 'mazare', 'iahnie']); }, 'leguminoase'],
+    [function (w) { return are(w, ['ciuperci', 'pleurotus', 'champignon']); }, 'ciuperci'],
+    [function (w, r) { return r[7] === 'mic_dejun'; }, 'mic-dejun'], [function (w, r) { return r[7] === 'gustare' || r[8] === 'gustari'; }, 'gustare'],
+    [function (w, r) { return r[5].indexOf('s') >= 0 || r[5].indexOf('v') >= 0; }, 'legume']
   ];
-  function simbol(r) {
-    var w = {};
+  var SIMBOL = { ciorba: '🥣', desert: '🍰', salata: '🥗', peste: '🐟', sarmale: '🥬', paste: '🍝', pui: '🍗', carne: '🥩', cartofi: '🥔',
+    oua: '🍳', mamaliga: '🌽', leguminoase: '🍲', ciuperci: '🍄', 'mic-dejun': '☕', gustare: '🥪', legume: '🥦', general: '🍽️' };
+  function poza(r) {
+    var w = {}, k = 'general';
     r[0].split('-').forEach(function (x) { w[x] = 1; });
-    for (var i = 0; i < SIMBOLURI.length; i++) if (SIMBOLURI[i][0](w, r)) return SIMBOLURI[i][1];
-    return '🍽️';
+    for (var i = 0; i < FELURI.length; i++) if (FELURI[i][0](w, r)) { k = FELURI[i][1]; break; }
+    return IMG[k] ? '<img class="cg-foto" src="../assets/ce-gatesc/' + k + '.webp?v=' + VIMG + '" alt="" loading="lazy" width="800" height="600">'
+      : '<span class="cg-em">' + SIMBOL[k] + '</span>';
   }
   function card(r, eticheta) {
     var et = eticheta ? '<span class="cg-et">' + esc(eticheta) + '</span>' : '';
     var post = r[5].indexOf('s') >= 0 ? '<span class="cg-bd">de post</span>' : '';
     var timp = r[4] ? '<span>⏱ ' + r[4] + ' min</span>' : '';
-    return '<a class="cg-card" href="' + r[0] + '.html" data-cg-r><span class="cg-ph" aria-hidden="true"><span class="cg-em">' + simbol(r) + '</span>' +
+    return '<a class="cg-card" href="' + r[0] + '.html" data-cg-r><span class="cg-ph" aria-hidden="true">' + poza(r) +
       et + post + '</span><span class="cg-cb"><b>' + esc(r[1]) + '</b><span class="cg-meta"><span class="cg-kc">' + zec(r[2]) + ' kcal</span>' + timp +
       '<span>' + String(Math.round(r[3] * 10) / 10).replace('.', ',') + ' g proteine</span></span></span></a>';
   }
@@ -191,7 +198,7 @@
     $('[data-cg-trimite]').disabled = false;
     if (POST) {
       var b = document.querySelector('[data-cg-post]');
-      b.innerHTML = '<span>🌿 Suntem în <b>' + POST.nume + '</b>, până pe ' + POST.pana.getDate() + ' ' + LUNI[POST.pana.getMonth()] + '.</span>' +
+      b.innerHTML = '<span>Suntem în <b>' + POST.nume + '</b>, până pe ' + POST.pana.getDate() + ' ' + LUNI[POST.pana.getMonth()] + '.</span>' +
         '<a class="cg-btn cg-btn-alb" href="mancare-de-post.html" data-cg-ev="banda_post">Mâncare de post →</a>';
       b.hidden = false;
     }

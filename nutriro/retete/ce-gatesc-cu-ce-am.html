@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap"/>
   <link rel="stylesheet" href="../assets/bara.css?v=5"/>
   <link rel="stylesheet" href="../assets/frigider.css?v=5"/>
-  <link rel="stylesheet" href="../assets/ce-gatesc.css?v=3"/>
+  <link rel="stylesheet" href="../assets/ce-gatesc.css?v=4"/>
   <script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
     t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   })(window, document, "clarity", "script", "zrv80ivr06");</script>
@@ -87,14 +87,19 @@
   <a class="nb-lista" href="../retete/lista-de-cumparaturi.html" aria-label="Lista de cumpărături" title="Lista de cumpărături"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2"/><circle cx="9.5" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg><span class="nb-lista-t">Lista</span><b data-lista-nr hidden></b></a>
   <a class="nb-ins" href="https://play.google.com/store/apps/details?id=ro.calorii.calculator&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dnutriro" target="_blank" rel="noopener"><img src="../assets/logo-buton.png" alt="" width="32" height="32"/><span>Instalează<span class="nb-ins-nume"> NutriRO</span></span></a>
 </div></header>
-<div class="cg" data-cg data-date="frigider-date.json?v=a46add13ef">
+<div class="cg" data-cg data-date="frigider-date.json?v=a46add13ef" data-img="" data-v="4">
+  <div class="crumbs cg-crumbs"><a href="../">NutriRO</a> / <a href="./">Rețete</a> / Ce gătesc azi?</div>
   <header class="cg-hero">
-    <div class="crumbs"><a href="../">NutriRO</a> / <a href="./">Rețete</a> / Ce gătesc azi?</div>
-    <h1>Ce gătesc azi?</h1>
-    <p>Hai să găsim împreună ce pui azi pe masă. Ia una dintre propunerile noastre, alege după poftă sau spune-ne ce ai în frigider.</p>
-    <nav class="cg-salt" aria-label="Pe pagină">
-      <a href="#propuneri">💡 Propunerile noastre</a><a href="#pofta">😋 Mi-e poftă de…</a><a href="#frigider">🧊 Fac cu ce am</a><a href="#colectii">📚 Colecții</a>
-    </nav>
+    <picture>
+      <img class="cg-hero-img" src="../assets/ce-gatesc/banner.webp?v=4" alt="Masă românească plină: sarmale cu mămăligă, ciorbă, mici, cârnați, salată și plăcintă" width="1500" height="812" fetchpriority="high"/>
+    </picture>
+    <div class="cg-hero-txt">
+      <h1>Ce gătesc azi?</h1>
+      <p>Hai să găsim împreună ce pui azi pe masă. Ia una dintre propunerile noastre, alege după poftă sau spune-ne ce ai în frigider.</p>
+      <nav class="cg-salt" aria-label="Pe pagină">
+        <a href="#propuneri">Propunerile noastre</a><a href="#pofta">Mi-e poftă de…</a><a href="#frigider">Fac cu ce am</a><a href="#colectii">Colecții</a>
+      </nav>
+    </div>
   </header>
   <div class="cg-post" data-cg-post hidden></div>
 
@@ -103,8 +108,8 @@
     <p class="cg-sub" data-cg-azi-sub>Am ales propunerile zilei. Le poți trimite oricui: poate gătiți împreună.</p>
     <div class="cg-grid" data-cg-azi><p class="cg-asteapta">Se încarcă propunerile…</p></div>
     <div class="cg-rand">
-      <button type="button" class="cg-btn" data-cg-alte disabled>🎲 Alte 3 propuneri</button>
-      <button type="button" class="cg-btn cg-btn-alb" data-cg-trimite disabled>📤 Trimite-le cuiva</button>
+      <button type="button" class="cg-btn" data-cg-alte disabled>Alte 3 propuneri</button>
+      <button type="button" class="cg-btn cg-btn-alb" data-cg-trimite disabled>Trimite-le cuiva</button>
       <span class="cg-mesaj" data-cg-mesaj role="status" aria-live="polite"></span>
     </div>
   </section>
@@ -113,19 +118,19 @@
     <h2>Mi-e poftă de…</h2>
     <p class="cg-sub">Apasă pe ce-ți face poftă. Poți alege mai multe și le scoți cu încă o apăsare.</p>
     <div class="cg-chips">
-        <button type="button" class="cg-chip" data-cg-p="mic_dejun" aria-pressed="false">🍳 Mic dejun</button>
-        <button type="button" class="cg-chip" data-cg-p="pranz" aria-pressed="false">🍲 Prânz</button>
-        <button type="button" class="cg-chip" data-cg-p="cina" aria-pressed="false">🌙 Cină</button>
-        <button type="button" class="cg-chip" data-cg-p="ciorbe" aria-pressed="false">🥣 Ciorbe</button>
-        <button type="button" class="cg-chip" data-cg-p="salate" aria-pressed="false">🥗 Salate</button>
-        <button type="button" class="cg-chip" data-cg-p="desert" aria-pressed="false">🍰 Desert</button>
-        <button type="button" class="cg-chip" data-cg-p="gustare" aria-pressed="false">🥪 Gustare</button>
-        <button type="button" class="cg-chip" data-cg-p="traditional" aria-pressed="false">🇷🇴 Tradițional</button>
-        <button type="button" class="cg-chip" data-cg-p="carne" aria-pressed="false">🍖 Cu carne</button>
-        <button type="button" class="cg-chip" data-cg-p="post" aria-pressed="false">🌿 De post</button>
-        <button type="button" class="cg-chip" data-cg-p="rapid" aria-pressed="false">⚡ Gata în 20 min</button>
-        <button type="button" class="cg-chip" data-cg-p="sub400" aria-pressed="false">🪶 Sub 400 kcal</button>
-        <button type="button" class="cg-chip" data-cg-p="prot" aria-pressed="false">💪 Multe proteine</button>
+        <button type="button" class="cg-chip" data-cg-p="mic_dejun" aria-pressed="false"><span class="cg-chip-em">☕</span>Mic dejun</button>
+        <button type="button" class="cg-chip" data-cg-p="pranz" aria-pressed="false"><span class="cg-chip-em">🍲</span>Prânz</button>
+        <button type="button" class="cg-chip" data-cg-p="cina" aria-pressed="false"><span class="cg-chip-em">🌙</span>Cină</button>
+        <button type="button" class="cg-chip" data-cg-p="ciorbe" aria-pressed="false"><span class="cg-chip-em">🥣</span>Ciorbe</button>
+        <button type="button" class="cg-chip" data-cg-p="salate" aria-pressed="false"><span class="cg-chip-em">🥗</span>Salate</button>
+        <button type="button" class="cg-chip" data-cg-p="desert" aria-pressed="false"><span class="cg-chip-em">🍰</span>Desert</button>
+        <button type="button" class="cg-chip" data-cg-p="gustare" aria-pressed="false"><span class="cg-chip-em">🥪</span>Gustare</button>
+        <button type="button" class="cg-chip" data-cg-p="traditional" aria-pressed="false"><span class="cg-chip-em">🥬</span>Tradițional</button>
+        <button type="button" class="cg-chip" data-cg-p="carne" aria-pressed="false"><span class="cg-chip-em">🥩</span>Cu carne</button>
+        <button type="button" class="cg-chip" data-cg-p="post" aria-pressed="false"><span class="cg-chip-em">🥦</span>De post</button>
+        <button type="button" class="cg-chip" data-cg-p="rapid" aria-pressed="false"><span class="cg-chip-em">⚡</span>Gata în 20 min</button>
+        <button type="button" class="cg-chip" data-cg-p="sub400" aria-pressed="false"><span class="cg-chip-em">🪶</span>Sub 400 kcal</button>
+        <button type="button" class="cg-chip" data-cg-p="prot" aria-pressed="false"><span class="cg-chip-em">💪</span>Multe proteine</button>
     </div>
     <p class="cg-rezumat" data-cg-rezumat role="status" aria-live="polite"></p>
     <div class="cg-grid" data-cg-rez></div>
@@ -204,11 +209,11 @@
     <h2>Colecții cu idei</h2>
     <p class="cg-sub">Am adunat răspunsurile la cele mai dese întrebări din bucătărie.</p>
     <div class="cg-cols">
-      <a class="cg-col" href="mancare-de-post.html"><span class="cg-col-em" aria-hidden="true">🍄</span><span class="cg-col-t">Mâncare de post</span><small>11 rețete</small></a>
-      <a class="cg-col" href="idei-cina-rapida.html"><span class="cg-col-em" aria-hidden="true">🍳</span><span class="cg-col-t">Idei de cină rapidă</span><small>10 rețete</small></a>
-      <a class="cg-col" href="ce-fac-cu-pieptul-de-pui.html"><span class="cg-col-em" aria-hidden="true">🍗</span><span class="cg-col-t">Ce fac cu pieptul de pui?</span><small>12 rețete</small></a>
-      <a class="cg-col" href="ce-gatesc-din-cartofi.html"><span class="cg-col-em" aria-hidden="true">🥔</span><span class="cg-col-t">Ce gătesc din cartofi?</span><small>10 rețete</small></a>
-      <a class="cg-col" href="idei-de-ciorba.html"><span class="cg-col-em" aria-hidden="true">🥣</span><span class="cg-col-t">Idei de ciorbă pentru toată săptămâna</span><small>11 rețete</small></a>
+      <a class="cg-col" href="mancare-de-post.html"><span class="cg-col-ph" aria-hidden="true"><span class="cg-col-em">🥦</span></span><span class="cg-col-t">Mâncare de post</span><small>11 rețete</small></a>
+      <a class="cg-col" href="idei-cina-rapida.html"><span class="cg-col-ph" aria-hidden="true"><span class="cg-col-em">🌙</span></span><span class="cg-col-t">Idei de cină rapidă</span><small>10 rețete</small></a>
+      <a class="cg-col" href="ce-fac-cu-pieptul-de-pui.html"><span class="cg-col-ph" aria-hidden="true"><span class="cg-col-em">🍗</span></span><span class="cg-col-t">Ce fac cu pieptul de pui?</span><small>12 rețete</small></a>
+      <a class="cg-col" href="ce-gatesc-din-cartofi.html"><span class="cg-col-ph" aria-hidden="true"><span class="cg-col-em">🥔</span></span><span class="cg-col-t">Ce gătesc din cartofi?</span><small>10 rețete</small></a>
+      <a class="cg-col" href="idei-de-ciorba.html"><span class="cg-col-ph" aria-hidden="true"><span class="cg-col-em">🥣</span></span><span class="cg-col-t">Idei de ciorbă pentru toată săptămâna</span><small>11 rețete</small></a>
     </div>
   </section>
   <section class="cg-cta">
@@ -249,6 +254,6 @@
 <script>(function(){function n(){var k=0;try{var o=JSON.parse(localStorage.getItem('nutriro-lista')||'null');if(o)k=(o.r||[]).length+(o.x||[]).length}catch(e){}document.querySelectorAll('[data-lista-nr]').forEach(function(b){b.textContent=k;b.hidden=!k})}n();addEventListener('storage',n);addEventListener('nutriro-lista',n);addEventListener('pageshow',n)})();</script>
 <script src="../assets/cautare.js?v=2"></script>
 <script src="../assets/frigider.js?v=5" defer></script>
-<script src="../assets/ce-gatesc.js?v=3" defer></script>
+<script src="../assets/ce-gatesc.js?v=4" defer></script>
 </body>
 </html>
