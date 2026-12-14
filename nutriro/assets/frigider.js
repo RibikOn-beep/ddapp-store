@@ -86,7 +86,13 @@
       else lipsa.push(x);
     });
     if (!folosesteFrigider || !princ) return null;
-    return { r: r, proc: total ? am / total : 0, ai: ai, lipsa: lipsa, din: din, putin: putin };
+    // câte alimente din frigider (familii) folosește rețeta: după asta se grupează rezultatele când ai ales mai multe
+    var fol = {};
+    ai.forEach(function (x) {
+      if (fr[x[0]]) fol[x[0]] = 1;
+      (ACOPERA[x[0]] || []).forEach(function (f) { if (fr[f]) fol[f] = 1; });
+    });
+    return { r: r, proc: total ? am / total : 0, ai: ai, lipsa: lipsa, din: din, putin: putin, fol: Object.keys(fol).length };
   }
   function trecFiltrele(r) {
     if (filtre.post && r[5].indexOf('s') < 0) return false;
@@ -142,7 +148,7 @@
     var scurt = D.scurt.filter(function (f) { return !areFam(fr, f); });
     $('[data-fr-scurt-t]').hidden = !scurt.length;
     $('[data-fr-scurt]').innerHTML = scurt.map(function (f) {
-      return '<li><button type="button" class="fr-scurt" data-fr-adauga="' + esc(D.implicit[f]) + '">+ ' + esc(FAM[f][1]) + '</button></li>';
+      return '<li><button type="button" class="fr-scurt" data-fr-adauga="' + esc(D.implicit[f]) + '"><span class="fr-scurt-in"><span class="fr-plus">+</span><span>' + esc(FAM[f][1]) + '</span></span></button></li>';
     }).join('');
     $('[data-fr-surprinde]').disabled = st.f.length === 0;
   }
@@ -196,6 +202,18 @@
     { k: 4, t: 'Îți mai trebuie 4 sau mai multe', s: 'o bază de pornire' }
   ];
 
+  // Când ai ales 2+ alimente: întâi rețetele care le folosesc pe toate, apoi pe cele cu mai puține;
+  // cele cu un singur aliment de-al tău stau sub un buton. În fiecare grupă, întâi cele la care îți lipsește mai puțin.
+  function grupeFolosite(n) {
+    var g = [];
+    for (var u = n; u >= 1; u--) {
+      g.push({ k: 'u' + u, u: u, t: u === n ? 'Folosesc tot ce ai ales' : 'Folosesc ' + u + ' din ' + n + ' alimente de-ale tale',
+        s: u === n ? (n === 2 ? 'amândouă alimentele' : 'toate cele ' + n + ' alimente') : '' });
+    }
+    return g;
+  }
+  function comparaFolosite(a, b) { return (a.lipsa.length - b.lipsa.length) || compara(a, b); }
+
   function deseneazaRezultate() {
     var zona = $('[data-fr-rez]'), rez = $('[data-fr-rezumat]');
     numaraCamara();
@@ -212,7 +230,8 @@
     var unul = toate.filter(function (e) { return e.lipsa.length === 1; }).length;
     rez.innerHTML = '<p>' + (revenire ? 'Bine ai revenit. ' : '') + (acum ? 'Cu ce ai, poți găti acum <b>' + nr(acum, 'rețetă', 'rețete') + '</b>.' : 'Încă nu ai tot ce trebuie pentru o rețetă întreagă.') + '</p>' +
       '<p>' + (unul ? 'La încă ' + nr(unul, 'rețetă', 'rețete') + ' îți lipsește un singur ingredient. ' : '') +
-      'Rețetele sunt în ordinea ingredientelor care îți lipsesc, de la cele mai puține.</p>';
+      (Object.keys(fr).length >= 2 ? 'Întâi vezi rețetele care folosesc tot ce ai ales, apoi pe cele care folosesc doar o parte.'
+        : 'Rețetele sunt în ordinea ingredientelor care îți lipsesc, de la cele mai puține.') + '</p>';
     var html = '';
     if (surpriza) html += '<section class="fr-box fr-surpriza"><h2>Surpriza ta</h2><ul class="fr-rez">' + card(surpriza, fr) +
       '</ul><p class="fr-mai"><button type="button" class="fr-btn fr-btn-alb" data-fr-surprinde>Altă surpriză</button></p></section>';
@@ -221,8 +240,18 @@
         ? 'Nicio rețetă nu trece de filtrele alese. Scoate un filtru ca să vezi ' + nr(toate.length, 'rețetă potrivită', 'rețete potrivite') + '.'
         : 'Încă nu am rețete pentru ce ai ales. Mai adaugă un aliment sau bifează ce ai în cămară.') + '</p></section>';
     }
-    GRUPE.forEach(function (g) {
-      var din = cuFiltre.filter(function (e) { return g.k === 4 ? e.lipsa.length >= 4 : e.lipsa.length === g.k; }).sort(compara);
+    var nFam = Object.keys(fr).length;
+    var grupe = nFam < 2 ? GRUPE : grupeFolosite(nFam);
+    grupe.forEach(function (g) {
+      var din = (g.u ? cuFiltre.filter(function (e) { return g.u === 1 ? e.fol <= 1 : e.fol === g.u; }).sort(comparaFolosite)
+        : cuFiltre.filter(function (e) { return g.k === 4 ? e.lipsa.length >= 4 : e.lipsa.length === g.k; }).sort(compara));
+      if (!din.length) return;
+      if (g.u === 1 && !arata.unul) {
+        html += '<p class="fr-mai"><button type="button" class="fr-btn fr-btn-alb" data-fr-unul>' + (din.length === 1
+          ? 'Arată și rețeta care folosește un singur aliment de-al tău'
+          : 'Arată și cele ' + nr(din.length, 'rețetă', 'rețete') + ' care folosesc un singur aliment de-al tău') + '</button></p>';
+        return;
+      }
       if (!din.length) return;
       if (g.k === 4 && !arata.multe) {
         html += '<p class="fr-mai"><button type="button" class="fr-btn fr-btn-alb" data-fr-multe>' + (din.length === 1
@@ -288,6 +317,7 @@
     } else if (t.hasAttribute('data-fr-surprinde')) surprinde();
     else if (t.hasAttribute('data-fr-inca')) { var g = t.getAttribute('data-fr-inca'); arata[g] = (arata[g] || PE_GRUPA) + PE_GRUPA; deseneazaRezultate(); }
     else if (t.hasAttribute('data-fr-multe')) { arata.multe = true; deseneazaRezultate(); }
+    else if (t.hasAttribute('data-fr-unul')) { arata.unul = true; deseneazaRezultate(); }
   }
 
   // ── căutarea de alimente (căutarea comună NutriRO: genericele întâi) ──

@@ -1,5 +1,5 @@
 /* NutriRO — „Ce gătesc azi?” (aprobat Dorel, 14 dec 2026; macheta în E:/dev/Pagina web/ce gatesc/).
-   „Propunerile noastre”: 3 rețete pe zi, aceleași pentru toată lumea (alese după data zilei), plus „Alte 3” și
+   „Propunerile noastre”: 4 rețete pe zi, aceleași pentru toată lumea (alese după data zilei), plus „Alte 4” și
    „Trimite-le cuiva” (linkul duce exact la propunerile trimise). „Mi-e poftă de…”: butoane care se combină.
    Banda de post apare singură în cele patru posturi de peste an. „Fac cu ce am” e în frigider.js și nu se atinge aici.
    Datele: retete/frigider-date.json, rândul unei rețete: [slug, titlu, kcal, proteine, minute, semne, ingrediente, masă, fel];
@@ -77,21 +77,27 @@
     [function (w, r) { return r[7] === 'mic_dejun'; }, 'mic-dejun'], [function (w, r) { return r[7] === 'gustare' || r[8] === 'gustari'; }, 'gustare'],
     [function (w, r) { return r[5].indexOf('s') >= 0 || r[5].indexOf('v') >= 0; }, 'legume']
   ];
-  var SIMBOL = { ciorba: '🥣', desert: '🍰', salata: '🥗', peste: '🐟', sarmale: '🥬', paste: '🍝', pui: '🍗', carne: '🥩', cartofi: '🥔',
-    oua: '🍳', mamaliga: '🌽', leguminoase: '🍲', ciuperci: '🍄', 'mic-dejun': '☕', gustare: '🥪', legume: '🥦', general: '🍽️' };
-  function poza(r) {
-    var w = {}, k = 'general';
+  // Banda grupei (varianta 2, aleasă de Dorel, 14 dec 2026): pictograma grupei, decolorată, și numele grupei scris mare.
+  // Pictograma e a grupei, nu poza rețetei; rețetele de post au mereu grupa „De post”. La fel în genereaza_retete.py (GRUPE_CG).
+  var GRUPE = { ciorba: 'Ciorbe și supe', desert: 'Deserturi', salata: 'Salate', peste: 'Pește', sarmale: 'Sarmale', paste: 'Paste',
+    pui: 'Pui și curcan', carne: 'Cu carne', cartofi: 'Cu cartofi', oua: 'Cu ouă', mamaliga: 'Cu mămăligă', leguminoase: 'Fasole și linte',
+    ciuperci: 'Cu ciuperci', 'mic-dejun': 'Mic dejun', gustare: 'Gustări', legume: 'Cu legume', general: 'Fel principal' };
+  function fel(r) {
+    var w = {};
     r[0].split('-').forEach(function (x) { w[x] = 1; });
-    for (var i = 0; i < FELURI.length; i++) if (FELURI[i][0](w, r)) { k = FELURI[i][1]; break; }
-    return IMG[k] ? '<img class="cg-foto" src="../assets/ce-gatesc/' + k + '.webp?v=' + VIMG + '" alt="" loading="lazy" width="800" height="600">'
-      : '<span class="cg-em">' + SIMBOL[k] + '</span>';
+    for (var i = 0; i < FELURI.length; i++) if (FELURI[i][0](w, r)) return FELURI[i][1];
+    return 'general';
   }
+  // Pictogramele cu brânză, ou, carne sau iaurt nu apar lângă o rețetă de post (la fel ca NU_POST_CG în genereaza_retete.py).
+  var NU_POST = { mamaliga: 1, oua: 1, carne: 1, pui: 1, peste: 1, 'mic-dejun': 1, gustare: 1 };
+  function grupa(r) { var k = fel(r); if (r[5].indexOf('s') >= 0 && NU_POST[k]) k = 'legume'; return [k, GRUPE[k]]; }  // rețetele de post își arată felul; „de post” e etichetă mică
+  function ic(k, cls) { return IMG[k] ? '<img class="' + cls + '" src="../assets/ce-gatesc/' + k + '.webp?v=' + VIMG + '" alt="" loading="lazy">' : ''; }
   function card(r, eticheta) {
+    var g = grupa(r);
     var et = eticheta ? '<span class="cg-et">' + esc(eticheta) + '</span>' : '';
-    var post = r[5].indexOf('s') >= 0 ? '<span class="cg-bd">de post</span>' : '';
-    var timp = r[4] ? '<span>⏱ ' + r[4] + ' min</span>' : '';
-    return '<a class="cg-card" href="' + r[0] + '.html" data-cg-r><span class="cg-ph" aria-hidden="true">' + poza(r) +
-      et + post + '</span><span class="cg-cb"><b>' + esc(r[1]) + '</b><span class="cg-meta"><span class="cg-kc">' + zec(r[2]) + ' kcal</span>' + timp +
+    var timp = r[4] ? '<span>' + (IMG.ceas ? ic('ceas', 'cg-ceas') : '⏱') + ' ' + r[4] + ' min</span>' : '';
+    return '<a class="cg-card" href="' + r[0] + '.html" data-cg-r><span class="cg-ph' + (eticheta ? ' cg-ph-et' : '') + '">' + et + ic(g[0], 'cg-gr-ic') +
+      '<span class="cg-gn"><small>Grupa' + (r[5].indexOf('s') >= 0 ? ' · <i>de post</i>' : '') + '</small>' + esc(g[1]) + '</span></span><span class="cg-cb"><b>' + esc(r[1]) + '</b><span class="cg-meta"><span class="cg-kc">' + zec(r[2]) + ' kcal</span>' + timp +
       '<span>' + String(Math.round(r[3] * 10) / 10).replace('.', ',') + ' g proteine</span></span></span></a>';
   }
 
@@ -103,14 +109,17 @@
     ['Ca la mama acasă', function (r) {
       return MASA[r[7]] && FARA_DULCE(r) && r[5].indexOf('t') >= 0 && r[2] >= 200 && r[2] <= 550 && (!POST || r[5].indexOf('s') >= 0);
     }],
-    ['Ceva mai ușor', function (r) { return MASA[r[7]] && FARA_DULCE(r) && r[2] > 0 && r[2] < 220; }]
+    ['Ceva mai ușor', function (r) { return MASA[r[7]] && FARA_DULCE(r) && r[2] > 0 && r[2] < 220; }],
+    // a patra, ca să fie 2 × 2 pe telefon (cerut de Dorel, 14 dec 2026)
+    ['Te ține sătul', function (r) { return MASA[r[7]] && FARA_DULCE(r) && r[5].indexOf('p') >= 0 && r[2] >= 250 && r[2] <= 650; }]
   ];
   function alege(rnd, fara) {
-    var luate = [];
+    var luate = [], feluri = {};  // cele 4 propuneri, din feluri diferite (nu două salate)
     SLOTURI.forEach(function (s) {
-      var bazin = R.filter(function (r) { return s[1](r) && !fara[r[0]] && luate.indexOf(r) < 0; });
+      var bazin = R.filter(function (r) { return s[1](r) && !fara[r[0]] && luate.indexOf(r) < 0 && !feluri[fel(r)]; });
+      if (!bazin.length) bazin = R.filter(function (r) { return s[1](r) && !fara[r[0]] && luate.indexOf(r) < 0; });
       if (!bazin.length) bazin = R.filter(function (r) { return s[1](r) && luate.indexOf(r) < 0; });
-      if (bazin.length) luate.push(bazin[Math.floor(rnd() * bazin.length)]);
+      if (bazin.length) { luate.push(bazin[Math.floor(rnd() * bazin.length)]); feluri[fel(luate[luate.length - 1])] = 1; }
     });
     return luate;
   }
@@ -148,6 +157,7 @@
     gustare: ['masa', function (r) { return r[7] === 'gustare' || r[8] === 'gustari'; }, 'gustare'],
     ciorbe: ['fel', function (r) { return r[8] === 'supe_ciorbe'; }, 'ciorbe'],
     salate: ['fel', function (r) { return r[8] === 'salate'; }, 'salate'],
+    peste: ['fel', function (r) { return fel(r) === 'peste'; }, 'pește'],
     carne: ['tip', function (r) { return r[5].indexOf('m') >= 0; }, 'cu carne'],
     post: ['tip', function (r) { return r[5].indexOf('s') >= 0; }, 'de post'],
     traditional: ['trad', function (r) { return r[5].indexOf('t') >= 0; }, 'tradițional'],
@@ -189,7 +199,7 @@
     var trimise = q ? decodeURIComponent(q[1]).split(',').map(function (s) { return dupaSlug[s]; }).filter(Boolean).slice(0, 6) : [];
     if (trimise.length) {
       azi = trimise;
-      $('[data-cg-azi-sub]').textContent = 'Cineva ți-a trimis propunerile astea. Îți place vreuna? Dacă nu, apasă „Alte 3 propuneri”.';
+      $('[data-cg-azi-sub]').textContent = 'Cineva ți-a trimis propunerile astea. Îți place vreuna? Dacă nu, apasă „Alte 4 propuneri”.';
     } else {
       azi = alege(zar(ziua), {});
     }
