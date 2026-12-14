@@ -151,6 +151,7 @@
       return '<li><button type="button" class="fr-scurt" data-fr-adauga="' + esc(D.implicit[f]) + '"><span class="fr-scurt-in"><span class="fr-plus">+</span><span>' + esc(FAM[f][1]) + '</span></span></button></li>';
     }).join('');
     $('[data-fr-surprinde]').disabled = st.f.length === 0;
+    var nota = $('[data-fr-surp-nota]'); if (nota) nota.hidden = st.f.length > 0;  // de ce e decolorat butonul
   }
 
   function deseneazaCamara() {
