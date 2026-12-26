@@ -246,6 +246,7 @@
 <script>(function(){var b=document.querySelector('.nb-burger'),p=document.getElementById('nb-panou');if(!b||!p)return;function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');b.classList.toggle('nb-deschis',o)}b.addEventListener('click',function(e){e.stopPropagation();set(p.hidden)});document.addEventListener('click',function(e){if(!p.hidden&&(!p.contains(e.target)||e.target.closest('a')))set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();</script>
 <script>(function(){var ds=[].slice.call(document.querySelectorAll('.nb-drop'));if(!ds.length)return;ds.forEach(function(d){d.addEventListener('toggle',function(){if(d.open)ds.forEach(function(o){if(o!==d)o.open=false})})});document.addEventListener('click',function(e){ds.forEach(function(d){if(d.open&&(!d.contains(e.target)||e.target.closest('.nb-menu a')))d.open=false})});document.addEventListener('keydown',function(e){if(e.key==='Escape')ds.forEach(function(d){d.open=false})})})();</script>
 <script>(function(){function n(){var k=0;try{var o=JSON.parse(localStorage.getItem('nutriro-lista')||'null');if(o)k=(o.r||[]).length+(o.x||[]).length}catch(e){}document.querySelectorAll('[data-lista-nr]').forEach(function(b){b.textContent=k;b.hidden=!k})}n();addEventListener('storage',n);addEventListener('nutriro-lista',n);addEventListener('pageshow',n)})();</script>
+<script src="../assets/masoara.js?v=1" defer></script>
 <script src="../assets/reteta.js?v=14" defer></script>
 </body>
 </html>

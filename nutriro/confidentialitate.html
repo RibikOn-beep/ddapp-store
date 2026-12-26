@@ -312,7 +312,7 @@
   <div class="page-header">
     <div class="page-label">🔒 GDPR</div>
     <h1 class="page-title">Politică de Confidențialitate</h1>
-    <p class="page-meta">Versiune 1.2 · În vigoare din 25 noiembrie 2026 ·<a href="mailto:nutriro2026@gmail.com" style="color:var(--green);text-decoration:none;">nutriro2026@gmail.com</a></p>
+    <p class="page-meta">Versiune 1.3 · În vigoare din 26 decembrie 2026 ·<a href="mailto:nutriro2026@gmail.com" style="color:var(--green);text-decoration:none;">nutriro2026@gmail.com</a></p>
   </div>
 
   <div class="info-box">
@@ -444,6 +444,7 @@ Măsuri de securitate:
   <tr><td>Google Play Services (Recording API)</td><td>Numărarea pașilor de către telefon</td><td>Local, pe telefon</td></tr>
   <tr><td>Google Health Connect</td><td>Pași de la ceas sau brățară</td><td>Local, pe telefon</td></tr>
   <tr><td>Open Food Facts</td><td>Coduri de bare</td><td>Franța (UE)</td></tr>
+  <tr><td>Microsoft Clarity</td><td>Statistici despre vizitele pe site (nu și în aplicație)</td><td>SUA</td></tr>
   <tr><td>RevenueCat</td><td>Gestionarea abonamentelor (ID-ul contului, istoricul achizițiilor)</td><td>SUA</td></tr>
 </table>
 
@@ -486,14 +487,21 @@ NutriRO îndeplinește aceste condiții — prin urmare, nu avem obligația lega
 Pentru orice aspect legat de protecția datelor, contactează direct Operatorul: nutriro2026@gmail.com</div>
     </div>
 
-    <div class="acc-item">
+    <div class="acc-item" id="cookie">
       <button class="acc-header" onclick="toggle(this)">
         <span class="acc-title">9. Cookie-uri și tracking</span>
         <span class="acc-icon">›</span>
       </button>
       <div class="acc-body">Aplicația mobilă NutriRO nu utilizează cookie-uri.
 
-Utilizăm identificatori de sesiune locali (AsyncStorage) exclusiv pentru menținerea stării de autentificare pe dispozitiv.</div>
+Utilizăm identificatori de sesiune locali (AsyncStorage) exclusiv pentru menținerea stării de autentificare pe dispozitiv.
+
+Site-ul ddapp.store/nutriro folosește Microsoft Clarity, ca să vedem ce pagini se citesc și unde se încurcă vizitatorii. Clarity înregistrează paginile deschise, clicurile, derularea, tipul dispozitivului și țara, și poate reda vizita sub formă de înregistrare. Ce scrii în calculator și în lista de cumpărături este ascuns în înregistrări.
+• Dacă nu răspunzi la întrebarea din josul paginii: Clarity măsoară vizita fără cookie-uri, câte o pagină pe rând.
+• Dacă apeși „Da, sigur”: Clarity pune cookie-uri de statistică, ca să vedem drumul dintr-o pagină în alta. Temei legal: consimțământul tău (Art. 6(1)(a) GDPR).
+• Dacă apeși „Nu, mulțumesc”: Clarity nu se mai încarcă.
+Răspunsul se ține minte în browserul tău. Nu folosim cookie-uri de publicitate.
+<a href="#cookie" data-statistici style="color:var(--green);">Schimbă răspunsul despre statistici</a></div>
     </div>
 
     <div class="acc-item">
@@ -505,7 +513,7 @@ Utilizăm identificatori de sesiune locali (AsyncStorage) exclusiv pentru menți
 
 Continuarea utilizării aplicației după această dată constituie acceptul modificărilor.
 
-Versiune: 1.2 · În vigoare din: 25 noiembrie 2026</div>
+Versiune: 1.3 · În vigoare din: 26 decembrie 2026</div>
     </div>
 
   </div>
@@ -550,6 +558,7 @@ Versiune: 1.2 · În vigoare din: 25 noiembrie 2026</div>
 <script>(function(){var b=document.querySelector('.nb-burger'),p=document.getElementById('nb-panou');if(!b||!p)return;function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');b.classList.toggle('nb-deschis',o)}b.addEventListener('click',function(e){e.stopPropagation();set(p.hidden)});document.addEventListener('click',function(e){if(!p.hidden&&(!p.contains(e.target)||e.target.closest('a')))set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();</script>
 <script>(function(){var ds=[].slice.call(document.querySelectorAll('.nb-drop'));if(!ds.length)return;ds.forEach(function(d){d.addEventListener('toggle',function(){if(d.open)ds.forEach(function(o){if(o!==d)o.open=false})})});document.addEventListener('click',function(e){ds.forEach(function(d){if(d.open&&(!d.contains(e.target)||e.target.closest('.nb-menu a')))d.open=false})});document.addEventListener('keydown',function(e){if(e.key==='Escape')ds.forEach(function(d){d.open=false})})})();</script>
 <script>(function(){function n(){var k=0;try{var o=JSON.parse(localStorage.getItem('nutriro-lista')||'null');if(o)k=(o.r||[]).length+(o.x||[]).length}catch(e){}document.querySelectorAll('[data-lista-nr]').forEach(function(b){b.textContent=k;b.hidden=!k})}n();addEventListener('storage',n);addEventListener('nutriro-lista',n);addEventListener('pageshow',n)})();</script>
+<script src="assets/masoara.js?v=1" defer></script>
 <!-- SUBSOL:END -->
 
 <script>
