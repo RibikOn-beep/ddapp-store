@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://ddapp.store/nutriro/</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/calorii-mancare-romaneasca.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/calorii-mancare-romaneasca.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/calorii-sarmale.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/calorii-ciorba-de-burta.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/calorii-papanasi.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -9,7 +9,7 @@
   <url><loc>https://ddapp.store/nutriro/calorii-cozonac.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/meniu-craciun-ca-la-bunica.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/calculator-calorii.html</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/retete/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/alivenci-moldovenesti-reinterpretate.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/amestec-de-seminte-magnesium-mix-de-post.html</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ardei-copt-cu-branza-telemea-si-ou.html</loc><lastmod>2026-11-28</lastmod></url>
@@ -89,7 +89,10 @@
   <url><loc>https://ddapp.store/nutriro/retete/bol-de-iaurt-cu-fructe-de-padure-berry-yoghurt-bowl.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/bol-de-ovaz-proteic-cu-lapte-de-soia-si-cacao-bruta-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/bol-delicios-buddha-delicious-buddha-bowl-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/bol-proteic-cu-pui-si-branza-cottage.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/bol-proteic-de-skyr-vegetal-cu-pudra-de-canabis-si-zmeura-de-post.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/bol-smoothie-cu-capsuni-si-cheesecake.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/bol-smoothie-cu-mure-si-cacao.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/boluri-cu-clatite-proteice-30g-proteina-fara-pudra-proteica.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/boluri-cu-clatite-proteice-pancake-bowls.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/bomboane-crocante-cu-nuca-de-cocos-si-ciocolata-toasted-coconut-bites.html</loc><lastmod>2026-12-18</lastmod></url>
@@ -150,6 +153,7 @@
   <url><loc>https://ddapp.store/nutriro/retete/brownie-la-microunde-cu-cartof-dulce-si-iaurt.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/brownie-lava-cu-branza-cottage-la-microunde.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/brownie-nutriro.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/brownies-keto-cu-dubla-ciocolata.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/bruschetta-cu-ciuperci-mushroom-bruschetta.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/bucatele-de-cocos-cu-chia-capsuni-si-afine-nutriro.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/bucati-de-aluat-cu-fulgi-de-ovaz-unt-de-arahide-si-miere-varianta.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -224,11 +228,17 @@
   <url><loc>https://ddapp.store/nutriro/retete/castraveti-cu-somon-si-crema-de-branza.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/catei-de-usturoi-copti-cu-branza-de-capra.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ce-fac-cu-pieptul-de-pui.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/retete/ce-gatesc-cu-ce-am.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/ce-gatesc-cu-ce-am.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ce-gatesc-din-cartofi.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ceapa-rosie-murata-rapid-quick-pickled-red-onion-de-post.html</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/chec-cu-banane-si-nuci.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/chec-cu-cartof-dulce.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/chec-cu-faina-de-migdale-si-portocale.html</loc><lastmod>2026-11-21</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/chec-cu-lamaie.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/chec-cu-mere-si-scortisoara.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/chec-cu-morcovi.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/chec-de-pui-terina-cu-masline.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/chec-dublu-cu-ciocolata.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/chec-light-cu-lamaie.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/chec-proteic-cu-lamaie.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/cheeseburger-de-casa-mai-bun-decat-fast-food.html</loc><lastmod>2026-12-24</lastmod></url>
@@ -251,6 +261,7 @@
   <url><loc>https://ddapp.store/nutriro/retete/cheesecake-fara-coacere-cu-zmeura.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/cheesecake-german-quark-stil-sanatos-bogat-in-proteine.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/cheesecake-la-pahar-cu-piersici-si-iaurt-grecesc.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/cheesecake-low-carb-cu-ciocolata-si-menta.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/cheesecake-proteic.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/cheesecake-rapid-cu-ciocolata-fara-coacere-fara-zahar.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/cheesecake-sanatos-2-ingrediente.html</loc><lastmod>2026-12-02</lastmod></url>
@@ -261,7 +272,7 @@
   <url><loc>https://ddapp.store/nutriro/retete/chifle-proteice-fara-faina-flourless-protein-buns.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/chifle-proteice-pufoase-cu-fulgi-de-ovaz-si-iaurt.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/chiftele-de-broccoli-cu-cascaval.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/retete/chiftele-de-curcan-la-cuptor.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/chiftele-de-curcan-la-cuptor.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/chiftele-de-curcan-low-carb.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/chiftele-de-linte-rosie-nutriro.html</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/chiftele-de-porc-cu-dovlecel.html</loc><lastmod>2026-11-27</lastmod></url>
@@ -279,6 +290,14 @@
   <url><loc>https://ddapp.store/nutriro/retete/chiftelute-de-vinete-cu-parmezan.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/chiftelute-din-carne-de-curcan-mic-dejun.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/chiftelute-din-carne-de-vita-cu-branza-feta-la-cuptor.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/chiftelute-keto-cremoase-stil-suedez.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/chiftelute-keto-cremoase-stil-toscan.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/chiftelute-keto-cu-inima-de-mozzarella.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/chiftelute-keto-cu-usturoi-si-parmezan.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/chiftelute-keto-de-curcan-cu-lamaie-si-usturoi.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/chiftelute-keto-invelite-in-bacon.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/chiftelute-keto-lipicioase-stil-coreean.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/chiftelute-keto-picante-cu-chipotle.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/chiftelute-vegane-din-naut-cu-marar-si-boia-de-post.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/chili-con-carne-dietetic-cu-fasole-si-scortisoara.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/chili-texan.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -290,8 +309,9 @@
   <url><loc>https://ddapp.store/nutriro/retete/chipsuri-de-pita-pitta-crisps-de-post.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/chipsuri-de-tortilla-coapte-baked-tortilla-chips-de-post.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/cici-cu-cartofi-galuste-mici-din-aluat-cu-cartofi-si-ceapa-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/retete/cina.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/cina.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ciocolata-keto-cu-menta-bark.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/ciocolata-keto-cu-menta-in-doua-straturi.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ciocolata-keto-cu-nuci-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ciorba-acra-din-salata-de-boeuf.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ciorba-ardeleneasca-de-cartofi-light.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -335,7 +355,7 @@
   <url><loc>https://ddapp.store/nutriro/retete/ciorba-radauteana-low-carb.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ciorba-radauteana-nutriro-low-calories-high-protein.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ciorba-taraneasca-de-pui-cu-iaurt.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/retete/ciorbe-si-supe.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/ciorbe-si-supe.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ciulama-de-pui-nutriro.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ciuperci-la-tigaie-cu-usturoi-de-post.html</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ciuperci-umplute-cu-branza-si-slanina.html</loc><lastmod>2026-11-26</lastmod></url>
@@ -347,6 +367,7 @@
   <url><loc>https://ddapp.store/nutriro/retete/clatite-fara-faina-si-fara-zahar.html</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/clatite-in-forma-de-taco-pancake-tacos-varianta-2.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/clatite-in-forma-de-taco-pancake-tacos.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/clatite-keto-cu-4-ingrediente.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/clatite-proteice-3-buc.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/clatite-proteice-cu-branza-cottage-si-afine.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/clatite-proteice-cu-branza-cottage.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -368,6 +389,7 @@
   <url><loc>https://ddapp.store/nutriro/retete/compot-de-casa-fara-zahar-de-post.html</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/conopida-la-cuptor-cu-naut-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/conopida-la-cuptor-cu-sos-de-iaurt-si-tahini.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/conopida-la-cuptor-cu-usturoi-si-parmezan.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/conopida-pane-cu-branza.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/conopida-pane-in-ou-airfryer.html</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/cordon-bleu-low-carb-din-piept-de-pui.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -424,8 +446,10 @@
   <url><loc>https://ddapp.store/nutriro/retete/cupcakes-cu-iaurt-si-fulgi-de-ciocolata.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/cupcakes-cu-unt-de-arahide-si-iaurt.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/cupcakes-marble-swirl-cu-iaurt-si-cacao.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/cupe-cheesecake-cu-afine-si-branza-cottage.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/cupe-cu-mousse-keto-eggnog.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/cupe-cu-oua-si-cartofi-potato-egg-cups.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/cupe-de-ou-cu-bacon-si-avocado.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/curcan-cu-dovlecei-la-tigaie.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/curcan-cu-guacamole.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/curcan-la-grill-cu-dovlecel-sotat.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -441,8 +465,9 @@
   <url><loc>https://ddapp.store/nutriro/retete/desert-cremos-in-stil-reese-s-iaurt-unt-de-arahide-ciocolata.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/desert-inghetat-cu-banana-ciocolata-si-capsuni-3-ingrediente.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/desert-rapid-cu-capsuni-fara-coacere-no-bake-strawberry-dessert.html</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/retete/deserturi.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/deserturi.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/dip-cremos-de-avocado.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/dip-cu-branza-cottage-si-verdeturi.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/dorada-la-cuptor-in-crusta-de-sare-si-ierburi.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/dovlecei-si-rosii-gratinate-la-cuptor-cu-crusta-de-albus-si-oregano.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/dovlecei-sote-light-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -469,7 +494,7 @@
   <url><loc>https://ddapp.store/nutriro/retete/fasole-frecata-pireu-de-fasole-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/fasole-refacuta-traditionala-refried-beans-de-post.html</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/fasole-verde-sote-cu-usturoi-si-spuma-proteica-de-albus.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/retete/feluri-principale.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/feluri-principale.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ficat-de-gasca-casnic-cu-mere.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ficat-de-pui-cu-ceapa-si-ardei-copt.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ficat-de-pui-cu-ceapa-si-smantana.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -507,6 +532,7 @@
   <url><loc>https://ddapp.store/nutriro/retete/fructe-confiate-cu-ciocolata-si-caramel-apple-caramel-chocolate-bark.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/fudge-cu-ciocolata-alba-si-fistic.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/fudge-cu-unt-de-arahide-si-iaurt-high-protein.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/fudge-keto-de-ciocolata-cu-alune-de-padure.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/fulgi-de-ciocolata-homemade-sanatosi.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/fulgi-de-grau-cu-banana-banana-shredded-wheats.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/fulgi-de-ovaz-cu-mere-si-scortisoara-apple-oats.html</loc><lastmod>2026-12-02</lastmod></url>
@@ -539,7 +565,7 @@
   <url><loc>https://ddapp.store/nutriro/retete/fursecuri-red-velvet.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/galuste-cu-branza-si-marar-in-apa.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/galuste-cu-prune.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/retete/garnituri.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/garnituri.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/gasca-cu-varza-murata-nutriro.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/gem-rapid-de-afine-cu-iaurt-si-chia.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/ghiveci-cu-cartof-dulce-si-piept-de-pui.html</loc><lastmod>2026-12-25</lastmod></url>
@@ -567,7 +593,7 @@
   <url><loc>https://ddapp.store/nutriro/retete/gulii-umplute-cu-carne-de-curcan.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/gummies-cu-capsuni-si-gelatina.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/gustari-proteice-din-iaurt-grecesc-cu-zmeura.html</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/retete/gustari.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/gustari.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/halva-de-casa-din-tahini-si-seminte-de-floarea-soarelui-cu-fistic-keto.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/humus-high-protein.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/iahnie-de-fasole-alba-cu-ciuperci-pleurotus-la-cuptor-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -727,7 +753,7 @@
   <url><loc>https://ddapp.store/nutriro/retete/mere-coapte-cu-stafide-light.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/mere-coapte-umplute-cu-ovaz-si-nuca-nutriro.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/mic-dejun-in-pahar-branza-capsuni-ovaz.html</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/retete/mic-dejun.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/mic-dejun.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/miel-cu-legume-la-cuptor.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/minciunele-crocante.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/mini-burgeri-din-curcan.html</loc><lastmod>2026-12-24</lastmod></url>
@@ -759,6 +785,7 @@
   <url><loc>https://ddapp.store/nutriro/retete/mousse-de-lamaie-cu-smantana-de-cocos.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/mousse-de-matcha-si-cocos.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/mousse-keto-de-cacao.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/mousse-keto-de-ciocolata-cu-branza-cottage.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/mousse-vegana-de-ciocolata-cu-curmale-2-ingrediente.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/mucenici-nutriro.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/muffin-proteic-cu-ou-si-curcan.html</loc><lastmod>2026-12-02</lastmod></url>
@@ -951,6 +978,12 @@
   <url><loc>https://ddapp.store/nutriro/retete/piure-hipocaloric-de-conopida-si-telina-cu-ricota-slaba.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/pizza-cu-hummus-in-stil-libanez-lebanese-style-hummus-pizza-de-post.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/pizza-fitness-cu-blat-de-morcov-si-pui.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/pizza-keto-cu-creveti-si-unt-de-usturoi-blat-din-conopida.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/pizza-keto-cu-pepperoni-si-blat-fathead.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/pizza-keto-cu-pui-bacon-si-sos-ranch.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/pizza-keto-cu-pui-bbq-blat-din-conopida.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/pizza-keto-cu-trei-branzeturi-si-spanac.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/pizza-keto-margherita-cu-blat-din-pui-crocant.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/pizza-keto-picanta-cu-pui-buffalo.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/pizza-low-carb-baza-de-conopida.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/pizza-tandoori-picanta-spicy-tandoori-pizza.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -1040,9 +1073,10 @@
   <url><loc>https://ddapp.store/nutriro/retete/prajitura-umeda-cu-banana-si-ciocolata.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/prajitura-umeda-de-ciocolata-la-tigaie.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/prajiturele-cu-miere-pentru-botez.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/prajiturele-keto-cu-miez-de-ciocolata-lava-cakes.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/prajituri-dulci-de-cartofi-sweet-tasting-potato-cakes.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/pranz-usor-pentru-picnic-easy-picnic-lunch.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/retete/pranz.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/pranz.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/praz-cu-masline-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/prepelite-la-cuptor-cu-cimbru.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/pudding-low-carb-de-vinete-cu-branza-si-ou.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -1084,72 +1118,160 @@
   <url><loc>https://ddapp.store/nutriro/retete/pulpe-de-pui-la-cuptor-cu-conopida.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/pulpe-de-pui-la-cuptor-cu-za-atar-si-rodie.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/pulpe-de-pui-la-cuptor-in-hartie-de-copt.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/quesadilla-low-carb-cu-pui.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/quesadilla-proteica.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/quesadilla-vegana-cu-fasole-si-legume-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/retete/retete-cu-multe-proteine.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/quinoa-cu-ricotta-si-sfecla-rosie.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/rata-confit-rapid-cu-varza-rosie-calita.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/retete-cu-multe-proteine.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/retete-de-casa.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/retete-de-sarbatori.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/retete/retete-rapide.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/retete/retete-regionale.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/retete-rapide.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/retete-regionale.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/ricotta-cu-cacao-si-alune.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/roast-beef-cu-ardei-copt.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/rosii-umplute-cu-curcan-si-branza-de-capra.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/rulada-cu-mere-cu-aluat-dospit.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/rulada-de-cartofi-cu-carne-tocata-ou-si-cascaval-nutriro.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/rulada-de-ciocolata-fara-zahar-buturuga-de-craciun.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/rulada-de-clatite-cu-crema-de-branza-si-zmeura.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/rulada-de-curcan-cu-spanac.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/rulada-din-piept-de-pui-cu-spanac.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/rulada-expres-din-albus-cu-crema-de-skyr-si-visine.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/rulouri-crocante-cu-legume-si-pui-wrap-sanatos-varianta-2.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/rulouri-crocante-cu-legume-si-pui-wrap-sanatos.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/rulouri-de-castravete-cu-crema-de-branza-si-somon.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/rulouri-de-curcan-cu-crema-de-branza-light.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/rulouri-de-dovlecel-cu-branza-ricotta.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/rulouri-de-dovlecel-cu-crema-de-branza.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/rulouri-de-salam-cu-branza-cheddar.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/rulouri-de-salata-cu-curcan-avocado-si-mustar.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/rulouri-de-salata-cu-pui.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/rulouri-de-scortisoara-cu-faina-de-migdale.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/rulouri-de-sunca-cu-crema-de-branza-si-castravete.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/rulouri-de-sunca-cu-unt-si-cascaval.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/rulouri-de-varza-dulce-umplute-cu-ciuperci-si-linte-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/rulouri-mozzarella-si-prosciutto.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salam-de-biscuiti-cu-nuci-si-stafide-nutriro-fara-coacere.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salam-de-biscuiti-dietetic.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salam-de-biscuiti-reinterpretat.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-calda-cu-ton-si-ou.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-calda-de-ciuperci-cu-baby-spanac-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-calda-de-ciuperci-si-sparanghel-la-tigaie-cu-dressing-fin-de-skyr.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-calda-de-conopida-cu-carnat-de-varza.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-calda-de-cotlet-de-porc-dezosat.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-calda-de-curcan-marinat.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-calda-de-edamame-tofu-presat-si-ciuperci-shiitake-de-post.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-calda-de-muschiulet-de-porc.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-calda-de-orez-integral-cu-ton.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-calda-de-piept-de-curcan.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-calda-de-pui-cu-legume.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-calda-de-quinoa-cu-legume-la-cuptor-si-sos-de-lamaie-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-calda-de-taitei-din-dovlecel-zoodles.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-cezar-light-cu-pui.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-cezar-low-carb.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-cezar-tip-restaurant.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-cobb-low-carb.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-cu-avocado.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-cu-cartof-dulce-copt.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-cu-couscous.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-cu-creveti.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-cu-curcan-si-avocado.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-cu-edamame-si-pui.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-cu-halloumi-si-avocado.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-cu-halloumi-si-castravete.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-cu-linte.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-cu-mozzarella-si-pesto.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-cu-naut-si-avocado.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-cu-naut-si-feta.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-cu-ou-si-avocado.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-cu-ou-si-bacon.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-cu-pui-si-branza-feta.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-cu-pui-si-porumb-nutriro.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-cu-quinoa-si-naut.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-cu-sfecla-si-avocado.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-cu-somon-afumat-si-avocado.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-cu-somon-afumat.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-cu-ton-si-fasole-rosie.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-cu-ton-si-feta.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-cu-varza-si-avocado.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-cu-vita-la-gratar-si-rucola.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-curcan-si-iaurt.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-de-ardei-copti-de-post.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-de-arugula-si-quinoa-arugula-and-quinoa-salad-de-post.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-de-boeuf-nutriro-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-de-boeuf-proteica-cu-telina-si-sos-cremos-de-skyr.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-de-caracatita-cu-lamaie-si-patrunjel.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-de-conopida-de-post.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-de-conopida-icre-false.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-de-creveti-cu-avocado-si-grapefruit.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-de-creveti-cu-avocado.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-de-curcan-cu-ardei-gras-si-dressing-de-mustar.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-de-curcan-cu-iaurt-si-telina-apium.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-de-fasole-boabe-de-post.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-de-fructe-de-padure-cu-frisca-fara-zahar.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-de-hrisca-cu-sfecla-rosie-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-de-icre-de-crap-cu-legume-versiune-usoara.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-de-icre-light-cu-lipie.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-de-masline-cu-branza-feta.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-de-naut-cu-ton.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-de-ou-cu-bacon.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-de-ou-cu-iaurt.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-de-ou-cu-mustar.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-de-pui-cu-avocado-si-sana.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-de-pui-cu-usturoi-copt-si-kale.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-de-quinoa-si-fasole-neagra-quinoa-black-bean-salad-de-post.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-de-rosii-cu-branza-de-vaci.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-de-rosii-cu-branza-telemea-slaba.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-de-rosii-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-de-sfecla-rosie-cu-hrean-de-post.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-de-ton-cu-avocado.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-de-ton-cu-castraveti-si-iaurt.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-de-ton-cu-fasole-verde-si-rosii.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-de-ton-cu-telina.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-de-ton-light.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-de-vinete-coapte-cu-iaurt.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-de-vinete-fara-maioneza-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-de-vinete-light-cu-iaurt.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-greceasca-cu-piept-de-pui.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-greceasca-cu-pui.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-in-stil-mexican-mexican-style-salad-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-keto-cu-ou-si-maioneza.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-keto-cu-pipote-si-bacon.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-mexicana-cu-fasole-neagra-si-porumb-de-post.html</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-mozzarella-si-rosii.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-nutriro.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-orientala-varianta-light.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-proteica-cu-branza-cottage.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-proteica-cu-tofu-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-proteica-de-castraveti-si-ridichi-cu-tzatziki-de-iaurt-grecesc.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-proteica-de-fasole-verde-cu-sos-de-iaurt.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-pui-si-telina.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-racoritoare-de-varza-alba-fenicul-si-edamame.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-racoritoare.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-rapida-cu-tofu-si-susan-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-rece-de-cod-posat.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-rece-de-creveti.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-rece-de-muschi-de-vita.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-rece-de-piept-de-pui.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-rece-de-pui-posat.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salata-suba.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/retete/salate.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-tutti-frutti-tutti-frutti-salad.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salata-usoara-cu-spanac-easy-spinach-salad.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salate.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/salsa-calda-de-vinete-si-ardei-la-air-fryer-cu-iaurt-proteic.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/salsa-de-post.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/samosas-vegetariene-coapte-baked-veggie-samosas.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/sandvis-crocant-cu-branza-grilled-cheese.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/sandvis-inghetat-cu-pop-tart-si-iaurt-protein-pop-tart-ice-cream-sandwich.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/sandwich-cu-somon-afumat.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/saramura-de-caras-marinat-la-gratar-cu-legume-coapte.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/saramura-de-macrou-la-gratar-cu-ardei-si-rosii-coapte.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/saramura-de-pui-sau-peste.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/sardine-cu-lamaie-si-masline.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/sardine-cu-ou-avocado-si-salata-crocanta.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/sardine-cu-salata-verde-si-avocado.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/sardine-in-sos-cremos-de-iaurt.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/sarmale-cu-ciuperci-si-pasat-mamaliga-de-post.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/sarmale-cu-urda-in-frunze-de-sfecla.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/sarmale-light-din-curcan.html</loc><lastmod>2026-12-22</lastmod></url>
@@ -1188,67 +1310,163 @@
   <url><loc>https://ddapp.store/nutriro/retete/smoothie-keto-cu-avocado-de-post.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/smoothie-proteic-cremos-cu-spirulina-spanac-si-lapte-de-soia-de-post.html</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/smoothie-proteic.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/smoothie-proteina-cu-catina-si-iaurt.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/smoothie-verde-de-post.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/smoothies-bowl-proteic-de-spirulina-mar-verde-si-pudra-de-mazare-de-post.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/snitel-polonez-de-pui.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/somon-afumat-cu-crema-de-branza.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/somon-cajun-cu-salsa-proaspata-de-avocado-si-rosii.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/somon-cu-broccoli-si-unt-clarifiat.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/somon-cu-broccoli-si-unt.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/somon-cu-conopida-si-unt.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/somon-cu-piure-de-conopida.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/somon-cu-sparanghel.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/somon-cu-usturoi-lamaie-si-sparanghel-la-cuptor.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/somon-glazurat-cu-miere-si-usturoi-honey-and-garlic-glazed-salmon.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/somon-in-crusta-de-susan.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/somon-la-abur-cu-fasole-verde-si-lamaie.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/somon-la-abur-cu-sparanghel-si-lamaie.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/somon-la-cuptor-cu-broccoli-si-sos-de-iaurt.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/somon-la-cuptor-cu-broccoli.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/somon-la-cuptor-cu-sos-cremos-de-spanac-usturoi-si-mascarpone.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/somon-la-cuptor-cu-unt-si-lamaie-servit-cu-sparanghel.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/sorbet-de-capsuni-3-ingrediente-de-post.html</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/sos-alb-bechamel-reteta-larousse-gastronomique.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/sos-cremos-afumat-si-usor-picant-pentru-salate-de-post.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/souffle-din-albus-de-ou-cu-pudra-proteica-si-scortisoara.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/spaghete-cu-tocana-de-curcan-spaghetti-with-turkey-ragu.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/spuma-cremoasa-de-cacao-si-vanilie-cu-skyr.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/spuma-de-capsuni-cu-gelatina.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/spuma-nutriro-cu-menta-si-cacao.html</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/spuma-nutriro-de-ciocolata-cu-branza-de-vaca.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/spuma-nutriro-de-lamaie-fara-zahar.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/steak-de-porc-cu-sparanghel-si-unt-cu-rozmarin.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/stir-fry-de-curcan-cu-shiitake-si-tamari.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/stir-fry-de-curcan-turkey-stir-fry.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/stufat-de-miel-cu-usturoi-verde-si-stevie-la-oala.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/suc-natural-pentru-ficat-rinichi-sistem-urinar-si-circulatie-de-post.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/sufleu-de-conopida.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/sufleu-in-ceasca-nutriro.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-acra-cu-zeama-de-varza-murata.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-aurie-de-chimen-cu-crutoane-proteice-de-ou-si-legume-aromate.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-aurie-de-pui-cu-legume-turmeric-si-taietei-fini.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-crema-consistenta-de-legume-si-pui-bogata-in-proteine.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-crema-cu-creveti-nutriro.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-crema-de-branza-nutriro.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-crema-de-broccoli-cu-branza.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-crema-de-dovleac-cu-seminte-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-crema-de-dovlecei-cu-menta-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-crema-de-linte-ca-in-dobrogea-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-crema-de-linte-rosie-si-morcov-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-crema-de-mazare-cu-iaurt.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-crema-de-rosii-cu-busuioc-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-cremoasa-de-broccoli-cu-cheddar.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-cremoasa-de-tofu-silken-si-sparanghel-cu-crutoane-de-tempeh-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-cubaneza-de-fasole-neagra-cuban-black-bean-soup.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-de-brezli-galuste-mici-din-faina-prajite.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-de-cartofi-cu-carnati.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-de-cartofi-noi.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-de-chimen.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-de-dovleac-dovlecel.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-de-fasole-boabe-jenghesa.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-de-fasole-cu-csipetke-galuste-mici-din-aluat.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-de-fasole-cu-varza-acra.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-de-fructe-visine-prune-mere.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-de-galuste-de-post-cu-rosii.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-de-linte-rosie-cu-chimen-si-lamaie-de-post.html</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-de-miel-cu-legume-radacinoase.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-de-miso-cu-tofu-si-alge-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-de-oua-acrita.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-de-paine-cu-crutoane.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-de-pastai-fasole-verde.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-de-praz-cu-linte-rosie.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-de-prune-uscate.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-de-pui-cu-kale-pentru-micul-dejun.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-de-pui-cu-lemongrass-si-ghimbir-stil-thai.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-de-pui-cu-taitei-de-casa.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-de-rosii-cu-busuioc-si-fulgi-de-ovaz-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-de-salata-salata-oparita.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-de-toamna-fall-style-soup-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-de-urzici.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-de-varza-acra.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-de-varza-cu-marar-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-de-varza-dulce.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-minestrone-fel-principal-consistent-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-nutriro-de-legume.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/supa-persana-cu-linte-si-branza-feta-persian-inspired-lentil-and-feta-soup.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-sanatoasa-de-sparanghel-healthy-asparagus-soup-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/supa-usoara-de-varza-easy-cabbage-soup-de-post.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tableta-de-iaurt-inghetat-cu-capsuni-si-granola.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/taco-rapid-cu-peste-easy-fish-tacos.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tarta-cu-banane-si-afine-banana-and-blueberry-tart.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tarta-cu-ceapa-branza-si-sunca-nutriro.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tarta-cu-ciocolata-si-alune.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tarta-cu-crema-de-branza-si-capsuni.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tarta-cu-lamaie-fara-coacere.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tarta-de-ciocolata-si-nuci-pecan.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tarta-rasturnata-cu-ceapa-rosie-mere-si-cimbru.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tarte-cu-crema-de-lamaie-si-bezea-low-carb.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tartine-cu-branza-de-vaci-granulata-si-sunca.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tartine-cu-ficat-de-pui-pateu-light.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tartine-de-vinete-coapte-cu-pasta-de-naut-si-rodie-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tartine-din-zucchini-cu-ton.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tartine-integrale-cu-ton.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tartine-keto-din-ardei-cu-salata-de-ou.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tartine-low-carb-cu-branza-si-somon.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tascute-cu-lecvar-derelye-taitei-umpluti-cu-magiun.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tava-cremoasa-de-hummus-creamy-hummus-platter.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tava-cu-cartof-dulce-si-oua-stil-pizza-varianta-2.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tava-cu-cartof-dulce-si-oua-stil-pizza.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tava-cu-legume-rase-si-branza-grated-vegetable-bake.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tava-cu-pui-ras-legume-si-branza-grated-chicken-bake.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tava-de-paste-cu-ton-tuna-pasta-bake.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/terci-cu-cacao-si-banana.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/terci-cu-mere-placinta-apple-pie-porridge.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/terci-cu-paine-cu-banana-banana-bread-porridge.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/terci-de-hrisca-cu-lapte-si-whey.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/terci-de-hrisca-cu-mar-si-nuci-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/terci-de-ovaz-cu-banana-si-afine-de-post.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/terci-de-ovaz-cu-lapte-si-mar.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/terci-gustos-de-hrisca-tasty-buckwheat-porridge.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/terci-proteic-cu-mere.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/terci-proteic-cu-pudra-whey.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/terci-proteic-cu-scortisoara-si-miere.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/terina-de-branza-cu-masline-si-rosii-uscate-nutriro.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/terina-rece-de-pui.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/teriyaki-somon-teriyaki-salmon.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tigaie-cu-pui-si-oua-chicken-and-eggs-skillet.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tigaie-de-orez-cu-legume-si-oua-rice-and-vegetable-skillet.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tigaie-picanta-de-pui-si-ardei.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tiramisu-cu-chia-si-iaurt-high-protein.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/toast-cu-avocado-si-tofu-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/toast-cu-ou-avocado-si-branza-cottage.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/toast-cu-ricotta-ou-si-spanac.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tocana-de-cartofi-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tocana-de-ceapa-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tocana-de-ciuperci-ardeleneasca-light-de-post.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tocana-de-fasole-rosie-cu-ardei-si-chimen-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tocana-de-miel-in-stil-jamaican.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tocana-de-naut-si-pui.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tocana-de-vita-low-carb.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tocanita-ardeleneasca-cu-curcan.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tocanita-bihoreana-var-nutriro.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tocanita-de-ciuperci-cu-mamaliga-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tocanita-de-ciuperci-cu-sos-de-rosii-si-usturoi-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tocanita-de-ciuperci-de-post.html</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tocanita-de-ciuperci-si-legume-cu-iaurt.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tocanita-de-curcan-cu-ceapa-si-ardei.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tocanita-de-dovlecei-ardeleneasca-light-de-post.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tocanita-de-gogonele-cu-ciuperci.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tocanita-de-inimioare-de-pui-cu-ciuperci-si-smantana.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tocanita-de-linte-verde-cu-ciuperci-si-cimbru-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tocanita-de-pui-cu-ciuperci.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tocanita-de-pui-cu-masline-si-lamaie-stil-grec.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tocanita-de-pui-cu-paste-si-sos-aromat-de-legume.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tocanita-de-pui-cu-sos-cremos-de-iaurt-grecesc-si-mamaliguta.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tocanita-de-vanat-cerb-cu-ciuperci.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tocanita-de-varza-cu-carne-slaba.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tocanita-de-vita-cu-ceapa.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tocanita-de-vita-cu-ciuperci.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tocanita-proteica-de-leguminoase-cu-ciuperci-si-praz-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tocanita-taraneasca-de-cartofi-cu-pleurotus-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tochitura-de-ciuperci-cu-ceapa-si-usturoi-de-post.html</loc><lastmod>2026-12-25</lastmod></url>
@@ -1279,10 +1497,16 @@
   <url><loc>https://ddapp.store/nutriro/retete/tofu-sfaramat-proteic-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tofu-sote-cu-tije-de-telina-si-sos-de-soia-de-post.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tofu-stir-fry-tofu-stir-fry-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/ton-cu-avocado-si-ou.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/ton-cu-fasole-rosie.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tort-buturuga-nutriro.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tort-de-biscuiti-cu-cafea-nutriro.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tort-din-faina-de-malai-porumb.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/tort-din-faina-de-malai.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tort-optimizat-proteic-si-scazut-caloric.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/tort-padurea-neagra-nutriro.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/toscana-cu-branza-cottage-si-spanac-high-protein-bake.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/trifle-cu-piersici-si-zmeura-pentru-micul-dejun-peach-melba-breakfast-trifle.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/trufe-baton-proteic-fit-cu-ciocolata-si-crema-de-branza.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/trufe-cu-ciocolata-si-cocos-fara-coacere.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/trufe-cu-zmeura-si-sampanie.html</loc><lastmod>2026-12-22</lastmod></url>
@@ -1290,17 +1514,36 @@
   <url><loc>https://ddapp.store/nutriro/retete/trufe-raw-cu-cacao-si-nuca-de-cocos-de-post.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/turta-dulce-de-craciun-nutriro.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/turte-pe-plita-paine-simpla-de-post.html</loc><lastmod>2026-11-10</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/uncrecz-clatite-groase-taiate.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/urda-cu-marar-si-ceapa-verde.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/vafe-pufoase-fluffy-waffles.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/vanata-la-cuptor-cu-sos-de-rosii-si-mozzarella.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/varza-a-la-cluj-light.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/varza-calita-cu-costita-afumata.html</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/varza-calita-fara-grasime-animala-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/varza-calita-la-cuptor-cu-soia-si-afumatura-vegetala-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/varza-de-post-umpluta-cu-cartofi-si-orez.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/varza-dulce-cu-ciolan-fraged-la-cuptor.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/varza-in-straturi-dietetica-caserola-cu-curcan-orez-basmati-si-smantana-light.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/vinete-cu-ciuperci-si-usturoi-la-tigaie-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/vinete-la-cuptor-cu-naut-si-rosii-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/vinete-pane-la-cuptor-cu-crusta-proteica-si-usturoi.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/vinete-umplute-cu-branza-de-vaci-0-2.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/vinete-umplute-cu-ciuperci-soia-si-legume-la-cuptor-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/vinete-umplute-cu-soia-granulata-si-legume-coapte-la-cuptor-de-post.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/vinete-umplute-la-cuptor-cu-pui-si-legume.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/virsli-de-casa-nutriro-alba-hunedoara.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/vita-cu-ciuperci-si-sos-de-unt.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/vita-la-tigaie-cu-sos-de-unt-si-usturoi.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/weetabix.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/wok-de-vita-slaba-cu-bok-choy-si-ghimbir.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/wrap-crocant-cu-pui.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/wrap-cu-hummus-si-ou-fiert.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/wrap-cu-ton-si-iaurt.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/wrap-din-salata-cu-tofu-afumat-de-post.html</loc><lastmod>2026-11-10</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/wrap-iceberg-cu-curcan.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/wrap-uri-sanatoase-din-ovaz-si-chia-2-ingrediente-de-post.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/retete/wurst-tunkata-cartofi-zdrobiti-cu-carnati.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/zacusca-de-casa-cantitate-mica-de-post.html</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/zacusca-de-vinete-de-casa-pentru-iarna-de-post.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/retete/zacusca-light-cu-ciuperci-de-post.html</loc><lastmod>2026-12-09</lastmod></url>
@@ -1322,7 +1565,7 @@
   <url><loc>https://ddapp.store/nutriro/traditionale/cozonac-de-mamaliga-cu-porc-oua-si-branza-de-stana.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/traditionale/foccacia-gradina.html</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/traditionale/gasca-cu-varza-murata.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://ddapp.store/nutriro/traditionale/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ddapp.store/nutriro/traditionale/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/traditionale/lichiu-sasesc-cu-magiun-de-prune-si-nuca.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/traditionale/lipii-cu-dovlecei.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://ddapp.store/nutriro/traditionale/mere-coapte-umplute-cu-ovaz-si-nuca.html</loc><lastmod>2026-12-09</lastmod></url>
