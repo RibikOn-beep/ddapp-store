@@ -591,6 +591,12 @@
     .tabs-row { justify-content: center; }
     .hero-left { text-align: center; }
     .hero-actions, .hero-stats { justify-content: center; }
+    /* BUTOANE-DRUM-01: „Rețete” și „NutriRO”, deasupra telefonului. */
+    .hero-visual { flex-direction: column; gap: 28px; }
+    .hero-drum { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; width: 100%; max-width: 300px; }
+    .hero-drum a { display: flex; align-items: center; justify-content: center; min-height: 52px; border-radius: 14px; border: 2px solid #0E3B2A; font: 800 1.1rem 'Bricolage Grotesque', 'Inter', sans-serif; text-decoration: none; background: #fff; color: #0E3B2A; }
+    .hero-drum a:first-child { background: #0E3B2A; color: #fff; }
+    .hero-drum a:hover { box-shadow: 0 8px 24px rgba(14,59,42,0.25); }
   </style>
   <!-- Microsoft Clarity: din subsol (assets/masoara.js, MASOARA-01, 26 dec 2026) -->
 </head>
@@ -704,6 +710,11 @@
       </div>
     </div>
     <div class="hero-visual">
+      <!-- BUTOANE-DRUM-01 (cerere Dorel, 27 dec 2026): cei veniți de la postările cu mâncare caută rețetele. -->
+      <div class="hero-drum">
+        <a href="retete/">Rețete</a>
+        <a href="#pentru-tine">NutriRO</a>
+      </div>
       <div class="phone-stack">
         <div class="phone-frame phone-1">
           <img src="assets/1.jpeg" alt="NutriRO: ecranul principal cu caloriile zilei" width="600" height="1300" style="height:auto"/>
