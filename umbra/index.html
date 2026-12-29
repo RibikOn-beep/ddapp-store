@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ro" data-l="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Aplicațiile Umbra</title>
+<link rel="icon" href="../umbra-vault/poze/umbra.webp">
+<style>
+@font-face{font-family:UmbraUbuntu;src:url(../umbra-vault/ubuntu-light.ttf);font-display:swap}
+:root{--deep:#0a0d16;--ink:#f0f4fb;--soft:#b3bed2;--line:#38445c;--cyan:#14e4ff}
+*{box-sizing:border-box;min-width:0}
+html{color-scheme:dark}
+body{margin:0;background:var(--deep);color:var(--ink);font:18px/1.62 "Segoe UI",system-ui,sans-serif;overflow-x:clip}
+html[data-l=ro] [lang=en],html[data-l=en] [lang=ro]{display:none}
+h1,h2,h3{font-family:UmbraUbuntu,"Segoe UI",sans-serif;font-weight:400;line-height:1.14;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,54px);max-width:17em}h2{font-size:clamp(30px,3.4vw,42px)}
+p{margin:0;max-width:62ch}p+p{margin-top:16px}a{color:var(--cyan)}img{display:block;max-width:100%;height:auto}
+header,footer,.lead,.both{padding-left:max(5vw,18px);padding-right:max(5vw,18px)}
+.in{max-width:1240px;margin:auto}
+header{padding-top:14px;padding-bottom:14px}
+header .in{display:flex;align-items:center;gap:12px}
+header b{font:400 22px UmbraUbuntu,"Segoe UI",sans-serif;margin-right:auto}
+.lang{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.lang button{min-width:48px;height:44px;border:0;background:none;color:var(--soft);font:inherit;font-size:15px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#064a63;color:#fff}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.lead{padding-top:clamp(28px,4vw,56px);padding-bottom:clamp(36px,4.5vw,64px)}
+.lead p{color:var(--soft);font-size:19px;margin-top:18px}
+.apps{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.app{display:flex;flex-direction:column;padding:clamp(36px,4vw,64px) clamp(18px,3.4vw,56px) 0;position:relative;overflow:hidden}
+.vault{background:linear-gradient(160deg,#333c47,#171c23 58%);padding-left:max(5vw,18px,calc((100vw - 1240px)/2))}
+.mirror{background:linear-gradient(200deg,#1b2f9c,#0b1150 62%);padding-right:max(5vw,18px,calc((100vw - 1240px)/2))}
+.app img.logo{width:clamp(96px,10vw,132px);height:clamp(96px,10vw,132px);object-fit:contain;margin-bottom:22px}
+.app p{color:#d5ddea;margin-top:14px}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 12px}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:9px 22px;border-radius:9px;font-weight:600;font-size:17px;text-decoration:none;text-align:center;background:var(--cyan);color:#04202a}
+.go:hover{background:#8df3ff}
+.go.more{background:none;border:1px solid #9fb0cc;color:#fff}.go.more:hover{background:#ffffff1c}
+small{display:block;color:#c2ccdd;font-size:15px}
+.shot{margin-top:auto;padding-top:36px}
+.shot img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:left top;border:1px solid #52617c;border-bottom:0;border-radius:10px 10px 0 0}
+.both{padding-top:clamp(48px,6vw,88px);padding-bottom:clamp(48px,6vw,88px)}
+.both .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px clamp(28px,5vw,72px)}
+.both p{color:var(--soft)}
+footer{padding-top:24px;padding-bottom:28px;color:var(--soft);font-size:15px;border-top:1px solid #232c3d}
+footer .in{display:flex;flex-wrap:wrap;gap:4px 26px;align-items:center}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:820px){.apps,.both .in{grid-template-columns:minmax(0,1fr)}.vault,.mirror{padding-left:max(5vw,18px);padding-right:max(5vw,18px)}}
+@media(max-width:480px){.go{width:100%}body{font-size:17px}}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <b>Umbra</b>
+  <div class="lang" role="group" aria-label="Limba / Language"><button id="l-ro" data-to="ro" aria-pressed="true">RO</button><button id="l-en" data-to="en" aria-pressed="false">EN</button></div>
+</div></header>
+
+<main>
+<section class="lead"><div class="in">
+  <h1><span lang="ro">Două aplicații pentru Windows care au grijă de datele tale</span><span lang="en">Two Windows apps that look after your data</span></h1>
+  <p><span lang="ro">Umbra Vault îți ține parolele într-un seif criptat, iar Umbra Mirror îți copiază fișierele pe un disc extern. Le poți folosi separat sau împreună.</span><span lang="en">Umbra Vault keeps your passwords in an encrypted vault, and Umbra Mirror copies your files to an external disk. You can use them separately or together.</span></p>
+</div></section>
+
+<div class="apps">
+<section class="app vault">
+  <img class="logo" src="../umbra-vault/poze/umbra.webp" width="256" height="256" alt="">
+  <h2>Umbra Vault</h2>
+  <p><span lang="ro">Este un manager de parole care rămâne pe calculatorul tău. Îți face câte o parolă nouă pentru fiecare site, o păstrează alături de conturile și notele tale secrete și se blochează singur când pleci de la calculator. Dacă uiți parola principală, deschizi seiful cu două dintre cele trei coduri de recuperare.</span><span lang="en">A password manager that stays on your computer. It makes a new password for every site, keeps it next to your accounts and secret notes, and locks by itself when you step away. If you forget the master password, you open the vault with two of the three recovery codes.</span></p>
+  <div class="act">
+    <a class="go" href="https://github.com/RibikOn-beep/umbra-vault-free/releases/latest/download/Umbra-Vault-Free-Setup.exe"><span lang="ro">Descarcă Umbra Vault Free</span><span lang="en">Download Umbra Vault Free</span></a>
+    <a class="go more" href="../umbra-vault/"><span lang="ro">Află mai multe</span><span lang="en">Learn more</span><span hidden> Umbra Vault</span></a>
+  </div>
+  <small><span lang="ro">Versiunea Free e gratuită, cu cod sursă public. Versiunea Pro se pregătește.</span><span lang="en">The Free version costs nothing and its source code is public. A Pro version is in preparation.</span></small>
+  <div class="shot">
+    <img lang="ro" src="../umbra-vault/poze/account-ro.webp" width="1400" height="963" alt="Seiful Umbra, cu lista de conturi">
+    <img lang="en" src="../umbra-vault/poze/account-en.webp" width="1400" height="963" alt="The Umbra vault, with the list of accounts">
+  </div>
+</section>
+
+<section class="app mirror">
+  <img class="logo" src="../umbra-mirror/poze/umbra-mirror.webp" width="256" height="256" alt="">
+  <h2>Umbra Mirror</h2>
+  <p><span lang="ro">Face o copie exactă a folderelor tale pe un disc extern. Compară cele două părți, îți arată ce s-a schimbat și copiază doar atât. Versiunile vechi ale fișierelor se mută într-o arhivă, de unde le poți aduce înapoi. Are și un manager de fișiere cu două panouri.</span><span lang="en">Makes an exact copy of your folders on an external disk. It compares the two sides, shows you what has changed and copies only that. Old versions of files are moved to an archive, where you can bring them back from. It also has a dual-pane file manager.</span></p>
+  <div class="act">
+    <a class="go store" href="https://apps.microsoft.com/detail/9n3pfhbbdwqt?hl=ro-RO"><span lang="ro">Instalează din Microsoft Store</span><span lang="en">Get it from the Microsoft Store</span></a>
+    <a class="go more" href="../umbra-mirror/"><span lang="ro">Află mai multe</span><span lang="en">Learn more</span><span hidden> Umbra Mirror</span></a>
+  </div>
+  <small><span lang="ro">Aplicația e gratuită.</span><span lang="en">The app is free.</span></small>
+  <div class="shot">
+    <img lang="ro" src="../umbra-mirror/poze/manager-ro.webp" width="1200" height="675" alt="Managerul de fișiere din Umbra Mirror">
+    <img lang="en" src="../umbra-mirror/poze/manager-en.webp" width="1200" height="675" alt="The file manager in Umbra Mirror">
+  </div>
+</section>
+</div>
+
+<section class="both"><div class="in">
+  <h2><span lang="ro">Împreună, ai seiful și pe discul extern</span><span lang="en">Together, your vault is on the external disk too</span></h2>
+  <div>
+    <p><span lang="ro">De obicei, Umbra Vault își ține seiful în folderul „Date”, lângă program. Dacă folosești Umbra Mirror ca să copiezi acest folder, ai seiful și pe discul extern, tot criptat. Închide Umbra Vault înainte de copiere, ca să se copieze ultima versiune.</span><span lang="en">Umbra Vault usually keeps its vault in the “Date” folder, next to the program. If you use Umbra Mirror to copy this folder, the vault is on the external disk too, still encrypted. Close Umbra Vault before copying, so that the latest version is copied.</span></p>
+    <p><span lang="ro">Codurile de recuperare ține-le în altă parte, nu doar pe calculator sau pe același disc. De ele ai nevoie ca să deschizi pe alt calculator un seif legat de cipul TPM.</span><span lang="en">Keep the recovery codes somewhere else, not only on the computer or on the same disk. You need them to open a vault bound to the TPM chip on another computer.</span></p>
+    <p><span lang="ro">Umbra Mirror și Umbra Vault Free nu se conectează la internet, nu au cont și nu au reclame. Amândouă sunt în română și engleză, pentru Windows 10 și 11 (64 de biți).</span><span lang="en">Umbra Mirror and Umbra Vault Free do not connect to the internet and have no account and no ads. Both are in English and Romanian, for Windows 10 and 11 (64-bit).</span></p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="in">
+  <span>Umbra, DamianD</span>
+  <a href="../umbra-vault/confidentialitate.html"><span lang="ro">Confidențialitate Umbra Vault</span><span lang="en">Umbra Vault privacy</span></a>
+  <a href="../umbra-mirror/confidentialitate.html"><span lang="ro">Confidențialitate Umbra Mirror</span><span lang="en">Umbra Mirror privacy</span></a>
+</div></footer>
+
+<script>{
+const speak=l=>{document.documentElement.lang=document.documentElement.dataset.l=l;
+ document.title=l=='ro'?'Aplicațiile Umbra':'Umbra apps';
+ for(const b of document.querySelectorAll('[data-to]'))b.setAttribute('aria-pressed',b.dataset.to==l);
+ document.querySelector('.store').href='https://apps.microsoft.com/detail/9n3pfhbbdwqt?hl='+(l=='ro'?'ro-RO':'en-US')};
+document.querySelector('.lang').onclick=e=>{if(e.target.dataset.to)speak(e.target.dataset.to)};
+speak(/^ro/i.test(navigator.language)?'ro':'en');
+}</script>
+</body>
+</html>
