@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ro" data-l="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Umbra Mirror</title>
+<link rel="icon" href="poze/umbra-mirror.webp">
+<style>
+:root{--deep:#080d35;--blue:#101a63;--panel:#121722;--ink:#f1f5ff;--soft:#b4c0e4;--line:#2c3a86;--cyan:#19e3ff;--green:#3ddc84;--amber:#ffc145;--red:#ff7a7a}
+*{box-sizing:border-box;min-width:0}
+html{color-scheme:dark;scroll-behavior:smooth}
+body{margin:0;background:var(--deep);color:var(--ink);font:18px/1.65 "Segoe UI",system-ui,sans-serif;overflow-x:clip}
+html[data-l=ro] [lang=en],html[data-l=en] [lang=ro]{display:none}
+h1,h2,h3{font-weight:600;line-height:1.12;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,58px)}h2{font-size:clamp(28px,3.5vw,40px)}h3{font-size:21px;line-height:1.3}
+p{margin:0;max-width:64ch}p+p{margin-top:16px}a{color:var(--cyan)}img{display:block;max-width:100%;height:auto}
+.soft p,.soft{color:var(--soft)}
+.band{padding:clamp(52px,7vw,100px) max(5vw,18px)}
+.in{max-width:1180px;margin:auto}
+header{padding:14px max(5vw,18px)}
+header .in{display:flex;align-items:center;gap:12px}
+header b{font-weight:600;font-size:20px;margin-right:auto}
+.lang{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.lang button{min-width:48px;height:44px;border:0;background:none;color:var(--soft);font:inherit;font-size:15px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#2350d8;color:#fff}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.top{background:radial-gradient(ellipse at 60% 45%,#18288a,#0b1150 62%,var(--deep));position:relative;overflow:hidden}
+.ring{position:absolute;width:1240px;left:50%;margin-left:-620px;top:-70px;opacity:.13;pointer-events:none}
+.top .in{position:relative}
+.hero{padding-top:clamp(30px,4vw,64px)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(28px,5vw,72px);align-items:end;margin-bottom:clamp(32px,4vw,52px)}
+.head p{color:#d3dcfa}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:10px 26px;margin-top:22px;border-radius:9px;background:linear-gradient(90deg,#19e3ff,#4aa8ff);color:#04143a;font-weight:600;font-size:18px;text-decoration:none;text-align:center}
+.go:hover{background:#8cf1ff}
+small{display:block;color:var(--soft);font-size:15px;margin-top:12px}
+.shot{border:1px solid #33438f;border-radius:10px;box-shadow:0 26px 60px #0008}
+.wide{width:100%}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.big{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+h2+p,h2+div{margin-top:18px}
+.demo{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(14px,2vw,22px)}
+.cols,.row{display:grid;grid-template-columns:minmax(0,1fr) 34px minmax(0,1fr);align-items:center}
+.cols{font-weight:600;font-size:16px;padding:0 10px 8px}.cols span:last-child{grid-column:3}
+.row{min-height:42px;padding:6px 10px;border-radius:7px;font-size:16px;line-height:1.3;margin-top:4px;background:#1a2130}
+.row i{font-style:normal;font-weight:700;text-align:center}
+.row span{overflow-wrap:anywhere}
+.new{color:var(--green)}.mod{color:var(--amber)}.old{color:var(--red)}.old s{text-decoration-thickness:1px}
+.arh{margin-top:14px;padding:12px 14px;border:1px dashed #5267c9;border-radius:9px;font-size:16px;min-height:78px;color:var(--soft)}
+.arh b{display:block;color:var(--ink)}
+.demo button{width:100%;min-height:50px;margin-top:14px;border:0;border-radius:9px;background:#0fae78;color:#02180f;font:600 17px "Segoe UI",system-ui,sans-serif;cursor:pointer}
+.demo button.cmp{background:#4b8dff;color:#04143a}
+.demo output{display:block;margin-top:12px;font-size:16px;min-height:52px}
+.light{background:#e6ecff;color:#0d1640}.light p{color:#2b376d}.light a{color:#1a3fc4}
+.light .strip{margin-top:36px}.light h2+div{margin-top:0}
+.know{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,56px);margin-top:34px}
+.know p{margin-top:8px;color:var(--soft)}
+.end{background:var(--blue)}.end p{color:#d3dcfa}
+footer{padding:30px max(5vw,18px);color:var(--soft);font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:900px){.two,.big,.head{grid-template-columns:minmax(0,1fr)}.know{grid-template-columns:minmax(0,1fr)}.ring{width:900px;margin-left:-450px}}
+@media(max-width:600px){.go{width:100%}.crop{aspect-ratio:4/3;object-fit:cover;object-position:left top}.shot.fis{object-position:right top}body{font-size:17px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="top">
+<svg class="ring" viewBox="0 0 400 400" fill="none" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#2b57e0"/><stop offset=".55" stop-color="#0a84ff"/><stop offset="1" stop-color="#14f0ff"/></linearGradient></defs><g stroke="url(#g)" stroke-width="26"><path d="M66 268A150 150 0 0 1 262 63"/><path d="M334 132A150 150 0 0 1 138 337"/></g><path fill="#14f0ff" d="M282 24 318 88 246 100z"/><path fill="#2b57e0" d="M118 376 82 312 154 300z"/></svg>
+<header><div class="in">
+  <img src="poze/umbra-mirror.webp" width="40" height="40" alt="">
+  <b>Umbra Mirror</b>
+  <div class="lang" role="group" aria-label="Limba / Language"><button id="l-ro" data-to="ro" aria-pressed="true">RO</button><button id="l-en" data-to="en" aria-pressed="false">EN</button></div>
+</div></header>
+<section class="band hero"><div class="in">
+  <div class="head">
+    <h1><span lang="ro">O oglindă exactă a fișierelor tale, pe discul extern</span><span lang="en">An exact mirror of your files, on your external disk</span></h1>
+    <div>
+      <p><span lang="ro">Umbra Mirror compară folderele de pe calculator cu cele de pe discul extern și copiază doar ce s-a schimbat. Dacă ai adăugat un punct într-un singur fișier din zece mii, se copiază doar acel fișier.</span><span lang="en">Umbra Mirror compares the folders on your computer with those on your external disk and copies only what has changed. If you added a single full stop to one file out of ten thousand, only that file is copied.</span></p>
+      <a class="go store" href="https://apps.microsoft.com/detail/9n3pfhbbdwqt?hl=ro-RO"><span lang="ro">Instalează din Microsoft Store</span><span lang="en">Get it from the Microsoft Store</span></a>
+      <small><span lang="ro">Gratuit, pentru Windows 10 și 11 (64 de biți). Fără cont și fără reclame.</span><span lang="en">Free, for Windows 10 and 11 (64-bit). No account and no ads.</span></small>
+    </div>
+  </div>
+  <img lang="ro" class="shot wide crop" src="poze/sincronizare-ro.webp" width="1600" height="517" alt="Compararea a două discuri în Umbra Mirror, cu fișierele noi, modificate și de scos">
+  <img lang="en" class="shot wide crop" src="poze/sincronizare-en.webp" width="1600" height="517" alt="Two disks compared in Umbra Mirror, with the new, changed and removed files">
+</div></section>
+</div>
+
+<main>
+<section class="band"><div class="in two">
+  <div>
+    <h2><span lang="ro">Vezi întâi ce se schimbă, apoi hotărăști</span><span lang="en">See what will change first, then decide</span></h2>
+    <div class="soft" lang="ro"><p>Alegi folderul tău, numit Sursă, și locul unde ții copia, numit Backup. Când apeși Compară nu se scrie nimic: Umbra Mirror îți arată, rând cu rând, ce fișiere sunt noi, care s-au modificat și care nu mai există în Sursă.</p><p>Abia după ce apeși Sincronizează, Backup-ul devine identic cu Sursa. Fișierele tale originale rămân neatinse, pentru că la sincronizare se scrie doar pe discul de backup.</p><p>Încearcă aici, pe câteva fișiere inventate.</p></div>
+    <div class="soft" lang="en"><p>You choose your own folder, called the Source, and the place where you keep the copy, called the Backup. Pressing Compare writes nothing: Umbra Mirror shows you, row by row, which files are new, which have changed and which no longer exist in the Source.</p><p>Only after you press Sync does the Backup become identical to the Source. Your original files stay untouched, because syncing writes only to the backup disk.</p><p>Try it here, on a few made-up files.</p></div>
+  </div>
+  <div class="demo">
+    <div class="cols"><span><span lang="ro">Sursă</span><span lang="en">Source</span></span><span>Backup</span></div>
+    <div id="rows"></div>
+    <div class="arh" id="arh"></div>
+    <button id="pas"></button>
+    <output id="spune"></output>
+  </div>
+</div></section>
+
+<section class="band light"><div class="in">
+  <div class="two" style="align-items:start">
+    <h2><span lang="ro">Versiunile vechi nu se pierd</span><span lang="en">Old versions are not lost</span></h2>
+    <div lang="ro"><p>Când un fișier este înlocuit sau scos de pe Backup, versiunea lui veche se mută în Arhivă, pe același disc. O poți aduce înapoi oricând, iar Arhiva nu se golește singură: tu hotărăști când renunți la ce e vechi.</p><p>Iar dacă ai stricat sau ai șters un fișier de pe calculator, îl cauți în Fișiere salvate și apeși Restaurează. Umbra Mirror îl pune înapoi exact unde era și păstrează și versiunea pe care o înlocuiește.</p></div>
+    <div lang="en"><p>When a file on the Backup is replaced or removed, its old version is moved to the Archive, on the same disk. You can bring it back at any time, and the Archive never empties itself: you decide when to let old versions go.</p><p>And if you have damaged or deleted a file on your computer, you look it up in Saved files and press Restore. Umbra Mirror puts it back exactly where it was and also keeps the version it replaces.</p></div>
+  </div>
+  <img lang="ro" class="shot wide crop fis strip" loading="lazy" src="poze/fisiere-ro.webp" width="1600" height="392" alt="Lista fișierelor salvate, fiecare cu butonul Restaurează">
+  <img lang="en" class="shot wide crop fis strip" loading="lazy" src="poze/fisiere-en.webp" width="1600" height="392" alt="The list of saved files, each with a Restore button">
+</div></section>
+
+<section class="band"><div class="in two">
+  <div>
+    <img lang="ro" class="shot" loading="lazy" src="poze/istoric-ro.webp" width="1200" height="675" alt="Istoricul sincronizărilor">
+    <img lang="en" class="shot" loading="lazy" src="poze/istoric-en.webp" width="1200" height="675" alt="The history of syncs">
+  </div>
+  <div>
+    <h2><span lang="ro">Știi mereu ce <span style="white-space:nowrap">s-a copiat</span> și dacă e întreg</span><span lang="en">You always know what was copied and whether it is intact</span></h2>
+    <div class="soft" lang="ro"><p>Fiecare sincronizare rămâne în istoric, cu fișierele copiate, înlocuite și scoase. Cauți un nume și afli când s-a schimbat ultima dată.</p><p>Din când în când poți verifica și discul. Umbra Mirror recitește fișierele de pe Backup, le compară cu amprenta notată la copiere și îți spune dacă lipsește vreunul sau dacă s-a stricat între timp.</p></div>
+    <div class="soft" lang="en"><p>Every sync stays in the history, with the files that were copied, replaced and removed. Search for a name and find out when it last changed.</p><p>From time to time you can check the disk as well. Umbra Mirror re-reads the files on the Backup, compares them with the fingerprint recorded when they were copied, and tells you if any are missing or have been damaged since.</p></div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="in two big">
+  <div>
+    <h2><span lang="ro">Are și un manager de fișiere</span><span lang="en">It has a file manager too</span></h2>
+    <div class="soft" lang="ro"><p>Când vrei să umbli singur prin foldere, ai două panouri alăturate, cu comenzile la îndemână. Copiezi și muți dintr-o parte în alta, redenumești mai multe fișiere odată, cauți după nume sau după textul din ele și lucrezi cu arhive ZIP, 7z și TAR.</p><p>Tot de aici compari două foldere, le sincronizezi în ambele sensuri și găsești fișierele pe care le ai de două ori. Dacă un fișier există deja la destinație, alegi tu ce se întâmplă cu el.</p></div>
+    <div class="soft" lang="en"><p>When you want to go through your folders yourself, you have two panels side by side, with the commands at hand. You copy and move from one side to the other, rename several files at once, search by name or by the text inside them, and work with ZIP, 7z and TAR archives.</p><p>From here you also compare two folders, sync them both ways and find the files you have twice. If a file already exists at the destination, you choose what happens to it.</p></div>
+  </div>
+  <div>
+    <img lang="ro" class="shot" loading="lazy" src="poze/manager-ro.webp" width="1200" height="675" alt="Managerul de fișiere cu două panouri">
+    <img lang="en" class="shot" loading="lazy" src="poze/manager-en.webp" width="1200" height="675" alt="The dual-pane file manager">
+  </div>
+</div></section>
+
+<section class="band" style="background:#0b1150"><div class="in">
+  <h2><span lang="ro">Ce e bine să știi</span><span lang="en">Good to know</span></h2>
+  <div class="know">
+    <div lang="ro"><h3>Nimic nu pleacă pe internet</h3><p>Umbra Mirror nu are cont, reclame sau statistici și nu trimite nimic nimănui. Fișierele tale se copiază doar între discurile alese de tine.</p></div>
+    <div lang="ro"><h3>Poți opri oricând</h3><p>Un fișier își primește numele abia când e copiat întreg. Dacă oprești copierea sau se ia curentul, versiunea veche rămâne la locul ei, iar data viitoare continui.</p></div>
+    <div lang="ro"><h3>Compararea poate fi și mai rapidă</h3><p>Prima sincronizare durează mai mult, pentru că se copiază tot. Pentru comparările următoare poți instala, dacă vrei, un mic serviciu Windows care află ce foldere s-au schimbat. Aplicația merge complet și fără el, iar serviciul se scoate oricând din Setări.</p></div>
+    <div lang="en"><h3>Nothing goes to the internet</h3><p>Umbra Mirror has no account, ads or statistics and sends nothing to anyone. Your files are copied only between the disks you choose.</p></div>
+    <div lang="en"><h3>You can stop at any time</h3><p>A file gets its name only once it has been copied in full. If you stop the copy or the power goes out, the old version stays in place, and you continue next time.</p></div>
+    <div lang="en"><h3>Comparing can be even faster</h3><p>The first sync takes longer, because everything is copied. For later comparisons you can install, if you wish, a small Windows service that finds out which folders have changed. The app works fully without it, and you can remove the service from Settings at any time.</p></div>
+  </div>
+</div></section>
+
+<section class="band end"><div class="in two">
+  <h2><span lang="ro">Conectează discul extern și fă prima copie</span><span lang="en">Connect your external disk and make the first copy</span></h2>
+  <div>
+    <p><span lang="ro">Aplicația este în română și engleză, iar manualul se deschide cu tasta F1. Este gratuită; dacă îți e de folos, poți oferi o cafea din Setări.</span><span lang="en">The app is in English and Romanian, and the manual opens with the F1 key. It is free; if you find it useful, you can buy me a coffee from Settings.</span></p>
+    <a class="go store" href="https://apps.microsoft.com/detail/9n3pfhbbdwqt?hl=ro-RO"><span lang="ro">Instalează din Microsoft Store</span><span lang="en">Get it from the Microsoft Store</span></a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="in">
+  <span>Umbra Mirror, DamianD</span>
+  <a href="https://ddapp.store/umbra-mirror/confidentialitate.html"><span lang="ro">Politica de confidențialitate</span><span lang="en">Privacy policy</span></a>
+  <a class="store" href="https://apps.microsoft.com/detail/9n3pfhbbdwqt?hl=ro-RO"><span lang="ro">Pagina din Microsoft Store</span><span lang="en">Microsoft Store page</span></a>
+</div></footer>
+
+<script>{
+const $=id=>document.getElementById(id), both=(ro,en)=>`<span lang="ro">${ro}</span><span lang="en">${en}</span>`;
+const files=[['same','Poze vară.jpg','Summer photos.jpg'],['mod','Buget.xlsx','Budget.xlsx'],['new','Contract.pdf','Contract.pdf'],['old','Lista veche.txt','Old list.txt']];
+const sign={same:'=',mod:'≠',new:'→',old:'✕'};
+let step=1;
+const draw=()=>{
+ $('rows').innerHTML=files.map(([k,ro,en])=>{
+  const n=both(ro,en), c=step==1?k:'', done=step==2;
+  const left=k=='old'?'':n, right=done?(k=='old'?'':n):k=='new'?'':(step==1&&k=='old'?`<s>${n}</s>`:n);
+  if(done&&k=='old')return '';
+  return `<div class="row ${c}"><span>${left}</span><i>${step==1?sign[k]:done?'=':''}</i><span>${right}</span></div>`}).join('');
+ $('arh').innerHTML='<b>'+both('Arhivă','Archive')+'</b>'+(step==2?both('Buget.xlsx (versiunea veche), Lista veche.txt','Budget.xlsx (old version), Old list.txt'):both('goală','empty'));
+ const b=$('pas');b.className=step==0?'cmp':'';b.innerHTML=[both('Compară','Compare'),both('Sincronizează','Sync'),both('Ia de la capăt','Start again')][step];
+ $('spune').innerHTML=[both('Cele două părți nu au fost comparate încă.','The two sides have not been compared yet.'),
+  both('Un fișier nou, unul modificat și unul care nu mai e în Sursă. Nu s-a scris nimic.','One new file, one changed and one no longer in the Source. Nothing has been written.'),
+  both('Backup-ul e identic cu Sursa. Ce era vechi e în Arhivă.','The Backup is identical to the Source. What was old is in the Archive.')][step]};
+$('pas').onclick=()=>{step=(step+1)%3;draw()};draw();
+const speak=l=>{document.documentElement.lang=document.documentElement.dataset.l=l;
+ for(const b of document.querySelectorAll('[data-to]'))b.setAttribute('aria-pressed',b.dataset.to==l);
+ for(const a of document.querySelectorAll('.store'))a.href='https://apps.microsoft.com/detail/9n3pfhbbdwqt?hl='+(l=='ro'?'ro-RO':'en-US')};
+document.querySelector('.lang').onclick=e=>{if(e.target.dataset.to)speak(e.target.dataset.to)};
+speak(/^ro/i.test(navigator.language)?'ro':'en');
+}</script>
+</body>
+</html>
