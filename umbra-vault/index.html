@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ro" data-l="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Umbra Vault</title>
+<link rel="icon" href="poze/umbra.webp">
+<style>
+@font-face{font-family:UmbraUbuntu;src:url(ubuntu-light.ttf);font-display:swap}
+:root{--ground:#17181b;--deep:#0d1117;--steel:#d6dce3;--ink:#eef2f6;--soft:#a9b5c2;--line:#384556;--cyan:#00e5ff}
+*{box-sizing:border-box;min-width:0}
+html{color-scheme:dark;scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,sans-serif;overflow-x:clip}
+html[data-l=ro] [lang=en],html[data-l=en] [lang=ro]{display:none}
+h1,h2,h3{font-family:UmbraUbuntu,"Segoe UI",sans-serif;font-weight:400;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.2vw,58px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:21px;line-height:1.3}
+p{margin:0;max-width:62ch}a{color:var(--cyan)}img{display:block;max-width:100%;height:auto}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.in{max-width:1180px;margin:auto}
+header{padding:14px max(5vw,18px);background:var(--deep)}
+header .in{display:flex;align-items:center;gap:12px}
+header b{font:400 21px UmbraUbuntu,"Segoe UI",sans-serif;margin-right:auto}
+.lang{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.lang button{min-width:48px;height:44px;border:0;background:none;color:var(--soft);font:inherit;font-size:15px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#064a63;color:#fff}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.hero{background:var(--deep);padding-top:clamp(30px,4vw,60px);padding-bottom:0}
+.hero .in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:clamp(28px,4vw,56px);align-items:center;padding-bottom:clamp(56px,8vw,110px)}
+.hero p{color:var(--soft);font-size:19px;margin:20px 0 28px}
+.go{display:inline-flex;align-items:center;min-height:54px;padding:10px 26px;border-radius:9px;background:var(--cyan);color:#04202a;font-weight:600;font-size:18px;text-decoration:none}
+.go:hover{background:#7df1ff}
+.hero small,.note{display:block;color:var(--soft);font-size:15px;margin-top:14px}
+.shot{border:1px solid var(--line);border-radius:10px;box-shadow:0 24px 60px #0009}
+.hero .shot{width:100%}
+.cut{height:clamp(40px,7vw,96px);margin-top:-1px;background:var(--deep);clip-path:polygon(0 0,100% 0,100% 12%,46% 52%,42% 92%,0 100%)}
+.edge{display:block;width:100%;height:clamp(40px,7vw,96px);margin-top:calc(-1*clamp(40px,7vw,96px))}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.do{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px clamp(24px,4vw,56px);margin-top:38px}
+.do p,.keep dd{color:var(--soft)}.do h3{margin-bottom:6px}
+.keep{margin:28px 0 0}.keep dt{font-weight:600;margin-top:18px}.keep dd{margin:2px 0 0}
+.steel{background:var(--steel);color:#141a21}
+.steel .lead{margin-top:16px;font-size:18px}
+.codes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.codes button{min-height:150px;border:2px solid #7d8a98;border-radius:12px;background:#eef1f4;color:#2b3541;font:inherit;cursor:pointer;display:grid;place-content:center;justify-items:center;gap:10px}
+.codes svg{width:46px;height:46px}
+.codes button[aria-pressed=true]{background:#12202b;border-color:#12202b;color:#fff}
+.codes button[aria-pressed=true] svg{color:var(--cyan)}
+.say{margin-top:16px;padding:16px 20px;border-radius:12px;background:#b9c3cd;font-weight:600;max-width:none}
+.say.ok{background:#12202b;color:var(--cyan)}
+.warn{margin-top:22px;font-weight:600}
+.ed{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);margin-top:36px}
+.ed ul{margin:14px 0 0;padding-left:20px;color:var(--soft)}.ed li{margin:7px 0}
+.ed .pro ul{columns:2;column-gap:40px}.ed .pro li{break-inside:avoid}
+.ed>div{border-top:1px solid var(--line);padding-top:22px}
+ol{margin:28px 0 0;padding-left:24px}ol li{margin:12px 0;padding-left:6px}
+footer{background:var(--deep);padding:34px max(5vw,18px);color:var(--soft);font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:860px){.hero .in,.two,.ed{grid-template-columns:minmax(0,1fr)}.hero .shot{width:100%}.do{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.do,.ed .pro ul{grid-template-columns:minmax(0,1fr);columns:1}.go{width:100%;justify-content:center;text-align:center}.codes button{min-height:118px;font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <img src="poze/umbra.webp" width="38" height="38" alt="">
+  <b>Umbra Vault</b>
+  <div class="lang" role="group" aria-label="Limba / Language"><button id="l-ro" data-to="ro" aria-pressed="true">RO</button><button id="l-en" data-to="en" aria-pressed="false">EN</button></div>
+</div></header>
+
+<main>
+<section class="band hero"><div class="in">
+  <div>
+    <h1><span lang="ro">Parolele tale rămân pe calculatorul tău</span><span lang="en">Your passwords stay on your computer</span></h1>
+    <p><span lang="ro">Umbra Vault este un manager de parole pentru Windows. Ține conturile și notele tale secrete într-un singur seif criptat, fără cont și fără servere.</span><span lang="en">Umbra Vault is a password manager for Windows. It keeps your accounts and secret notes in a single encrypted vault, with no account and no servers.</span></p>
+    <a class="go" href="https://github.com/RibikOn-beep/umbra-vault-free/releases/latest/download/Umbra-Vault-Free-Setup.exe"><span lang="ro">Descarcă Umbra Vault Free</span><span lang="en">Download Umbra Vault Free</span></a>
+    <small><span lang="ro">Gratuit, pentru Windows 10 și 11 (64 de biți). <a href="https://github.com/RibikOn-beep/umbra-vault-free">Codul sursă e public</a>.</span><span lang="en">Free, for Windows 10 and 11 (64-bit). <a href="https://github.com/RibikOn-beep/umbra-vault-free">The source code is public</a>.</span></small>
+  </div>
+  <div>
+    <img lang="ro" class="shot" src="poze/account-ro.webp" width="1400" height="963" alt="Seiful Umbra deschis, cu lista de conturi și un cont de probă">
+    <img lang="en" class="shot" src="poze/account-en.webp" width="1400" height="963" alt="The Umbra vault, open, with the list of accounts and a sample account">
+  </div>
+</div></section>
+<div class="cut"></div>
+<svg class="edge" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 98 42 90 46 50 100 10" fill="none" stroke="#00e5ff" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+
+<section class="band"><div class="in">
+  <h2><span lang="ro">Ce faci cu Umbra</span><span lang="en">What you do with Umbra</span></h2>
+  <div class="do" id="do"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="in two">
+  <div>
+    <img lang="ro" class="shot" loading="lazy" src="poze/generator-ro.webp" width="1400" height="963" alt="Generatorul de parole">
+    <img lang="en" class="shot" loading="lazy" src="poze/generator-en.webp" width="1400" height="963" alt="The password generator">
+  </div>
+  <div>
+    <h2><span lang="ro">Câte o parolă nouă pentru fiecare site</span><span lang="en">A new password for every site</span></h2>
+    <p style="margin-top:18px;color:var(--soft)"><span lang="ro">Generatorul face parole, fraze din cuvinte și nume de utilizator. Vezi cât de greu ar fi de ghicit fiecare și o pui direct într-un cont nou.</span><span lang="en">The generator makes passwords, word phrases and user names. You see how hard each one would be to guess, and you put it straight into a new account.</span></p>
+  </div>
+</div></section>
+
+<section class="band steel"><div class="in two">
+  <div>
+    <h2><span lang="ro">Trei coduri de recuperare. Oricare două îți deschid seiful.</span><span lang="en">Three recovery codes. Any two open your vault.</span></h2>
+    <p class="lead"><span lang="ro">Le primești când faci seiful. Îți trebuie dacă uiți parola principală sau schimbi calculatorul. Încearcă aici: apasă pe coduri.</span><span lang="en">You get them when you create the vault. You need them if you forget the master password or change the computer. Try it here: press the codes.</span></p>
+    <p class="warn"><span lang="ro">Nu le ține doar pe calculator și nu le confunda cu parola principală. Dacă pierzi și parola, și codurile, nimeni nu mai poate deschide seiful, nici autorul.</span><span lang="en">Do not keep them only on the computer, and do not confuse them with the master password. If you lose both the password and the codes, nobody can open the vault, not even the author.</span></p>
+  </div>
+  <div>
+    <div class="codes" id="codes"></div>
+    <p class="say" id="say" role="status"></p>
+  </div>
+</div></section>
+
+<section class="band"><div class="in two">
+  <div>
+    <h2><span lang="ro">Cum îți păzește datele</span><span lang="en">How it guards your data</span></h2>
+    <dl class="keep" id="keep"></dl>
+  </div>
+  <div>
+    <img lang="ro" class="shot" loading="lazy" src="poze/protections-ro.webp" width="1400" height="963" alt="Lista protecțiilor active din Umbra">
+    <img lang="en" class="shot" loading="lazy" src="poze/protections-en.webp" width="1400" height="963" alt="The list of active protections in Umbra">
+  </div>
+</div></section>
+
+<section class="band" style="background:var(--deep)"><div class="in">
+  <h2><span lang="ro">Free și Pro</span><span lang="en">Free and Pro</span></h2>
+  <div class="ed">
+    <div>
+      <h3>Umbra Vault Free</h3>
+      <p style="margin-top:10px;color:var(--soft)"><span lang="ro">Tot ce ai citit mai sus, fără limită de conturi, fără reclame și fără plată. Dacă îți place, poți oferi o cafea din program.</span><span lang="en">Everything you have read above, with no limit on accounts, no ads and nothing to pay. If you like it, you can buy me a coffee from the app.</span></p>
+    </div>
+    <div class="pro">
+      <h3>Umbra Vault Pro</h3>
+      <p style="margin-top:10px;color:var(--soft)"><span lang="ro">Se pregătește și nu e încă în vânzare. Deschide același seif ca Free și are în plus:</span><span lang="en">In preparation, not on sale yet. It opens the same vault as Free and adds:</span></p>
+      <ul id="pro"></ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="in two" style="align-items:start">
+  <div>
+    <h2><span lang="ro">Instalarea</span><span lang="en">Installation</span></h2>
+    <ol>
+      <li><span lang="ro">Descarcă <a href="https://github.com/RibikOn-beep/umbra-vault-free/releases/latest/download/Umbra-Vault-Free-Setup.exe">Umbra-Vault-Free-Setup.exe</a>.</span><span lang="en">Download <a href="https://github.com/RibikOn-beep/umbra-vault-free/releases/latest/download/Umbra-Vault-Free-Setup.exe">Umbra-Vault-Free-Setup.exe</a>.</span></li>
+      <li><span lang="ro">Deschide fișierul, alege folderul și apasă „Instalează”. Nu îți trebuie drepturi de administrator.</span><span lang="en">Open the file, choose the folder and press “Install”. You do not need administrator rights.</span></li>
+      <li><span lang="ro">Fă seiful, alege parola principală și notează cele trei coduri de recuperare.</span><span lang="en">Create the vault, choose the master password and write down the three recovery codes.</span></li>
+    </ol>
+  </div>
+  <div>
+    <h3><span lang="ro">De ce poate apărea un avertisment</span><span lang="en">Why a warning may appear</span></h3>
+    <p style="margin-top:10px;color:var(--soft)"><span lang="ro">Fișierul de instalare nu este semnat digital, deci Windows poate afișa un avertisment la deschidere. Suma de control (SHA-256) e scrisă pe <a href="https://github.com/RibikOn-beep/umbra-vault-free/releases/latest">pagina versiunii</a>, ca să poți verifica fișierul.</span><span lang="en">The installer is not digitally signed, so Windows may show a warning when you open it. The checksum (SHA-256) is on the <a href="https://github.com/RibikOn-beep/umbra-vault-free/releases/latest">release page</a>, so you can check the file.</span></p>
+    <h3 style="margin-top:30px"><span lang="ro">O provocare</span><span lang="en">A challenge</span></h3>
+    <p style="margin-top:10px;color:var(--soft)"><span lang="ro">Un seif Umbra adevărat, cu un singur cont, e public. Dacă îi afli parola, <a href="https://github.com/RibikOn-beep/umbra-vault-free#challenge-what-is-in-the-vault">spune cum ai reușit</a>.</span><span lang="en">A real Umbra vault with a single account is public. If you find its password, <a href="https://github.com/RibikOn-beep/umbra-vault-free#challenge-what-is-in-the-vault">tell me how you did it</a>.</span></p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="in">
+  <span>Umbra Vault, DamianD</span>
+  <a href="https://ddapp.store/umbra-vault/confidentialitate.html"><span lang="ro">Politica de confidențialitate</span><span lang="en">Privacy policy</span></a>
+  <a href="https://github.com/RibikOn-beep/umbra-vault-free"><span lang="ro">Codul sursă</span><span lang="en">Source code</span></a>
+  <a href="https://github.com/RibikOn-beep/umbra-vault-free/issues"><span lang="ro">Întrebări și probleme</span><span lang="en">Questions and problems</span></a>
+</div></footer>
+
+<script>{
+const $=id=>document.getElementById(id), both=(ro,en)=>`<span lang="ro">${ro}</span><span lang="en">${en}</span>`;
+$('do').innerHTML=[
+ ['Le ții la un loc','Keep them together','Conturi și note secrete, în dosare, cu căutare și sortare.','Accounts and secret notes, in folders, with search and sorting.'],
+ ['Le aduci din altă parte','Bring them over','Import din Chrome, Edge, Brave, Firefox și KeePass.','Import from Chrome, Edge, Brave, Firefox and KeePass.'],
+ ['Le iei cu tine','Take them with you','Export în KeePass sau CSV, oricând.','Export to KeePass or CSV, at any time.'],
+ ['Te întorci la o copie','Go back to a copy','Umbra face singură copii de rezervă, pe care le restaurezi când vrei.','Umbra makes backup copies by itself, and you restore them when you want.'],
+ ['Copiezi fără griji','Copy without worry','Parola copiată se șterge singură din clipboard.','A copied password is cleared from the clipboard by itself.'],
+ ['O folosești în limba ta','Use it in your language','Română și engleză, cu un ghid în program.','Romanian and English, with a guide in the app.'],
+].map(([a,b,c,d])=>`<div><h3>${both(a,b)}</h3><p>${both(c,d)}</p></div>`).join('');
+$('keep').innerHTML=[
+ ['Două straturi de criptare','Two layers of encryption','AES-256-GCM, apoi XChaCha20-Poly1305. Cheia vine din parola ta, prin Argon2id.','AES-256-GCM, then XChaCha20-Poly1305. The key comes from your password, through Argon2id.'],
+ ['Legat de calculatorul tău','Bound to your computer','Pe un calculator cu cip TPM 2.0, seiful copiat în altă parte nu se deschide doar cu parola.','On a computer with a TPM 2.0 chip, a vault copied elsewhere does not open with the password alone.'],
+ ['Parola, pe un ecran separat','The password, on a separate screen','O scrii pe un ecran Windows la care celelalte programe nu ajung în mod obișnuit.','You type it on a Windows desktop that other programs do not normally reach.'],
+ ['Se blochează singur','Locks by itself','După timpul ales, la Win+L și când calculatorul intră în repaus.','After the time you choose, on Win+L and when the computer goes to sleep.'],
+ ['Nu se conectează la internet','Does not connect to the internet','Umbra Vault Free nu trimite și nu primește nimic.','Umbra Vault Free sends nothing and receives nothing.'],
+].map(([a,b,c,d])=>`<dt>${both(a,b)}</dt><dd>${both(c,d)}</dd>`).join('');
+$('pro').innerHTML=[
+ ['coduri 2FA lângă cont','2FA codes next to the account'],['extensie pentru Firefox, Chrome, Edge și Brave','extension for Firefox, Chrome, Edge and Brave'],
+ ['carduri, acte, rețele Wi-Fi și servere','cards, documents, Wi-Fi networks and servers'],['fișiere atașate și fișiere criptate separat','attached files and separately encrypted files'],
+ ['varianta de pe stick USB','the version on a USB stick'],['stick USB ca a doua cheie','a USB stick as a second key'],
+ ['verificarea parolelor slabe și compromise','checking for weak and compromised passwords'],['copii de rezervă și în al doilea loc','backup copies in a second place too'],
+ ['ștergere sigură a fișierelor','secure deletion of files'],
+].map(([a,b])=>`<li>${both(a,b)}</li>`).join('');
+$('codes').innerHTML=[1,2,3].map(n=>`<button id="cod-${n}" aria-pressed="${n==1}"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><circle cx="15" cy="24" r="8"/><path d="M23 24h20M36 24v8M43 24v6"/></svg>${both('Codul '+n,'Code '+n)}</button>`).join('');
+const tell=()=>{const n=document.querySelectorAll('#codes [aria-pressed=true]').length;$('say').className='say'+(n>1?' ok':'');
+ $('say').innerHTML=n>1?both('Seiful se deschide.','The vault opens.'):n?both('Un singur cod nu deschide nimic.','A single code opens nothing.'):both('Seiful e închis.','The vault is closed.')};
+$('codes').onclick=e=>{const b=e.target.closest('button');if(b){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!='true');tell()}};tell();
+const speak=l=>{document.documentElement.lang=document.documentElement.dataset.l=l;for(const b of document.querySelectorAll('[data-to]'))b.setAttribute('aria-pressed',b.dataset.to==l)};
+document.querySelector('.lang').onclick=e=>{if(e.target.dataset.to)speak(e.target.dataset.to)};
+speak(/^ro/i.test(navigator.language)?'ro':'en');
+}</script>
+</body>
+</html>
