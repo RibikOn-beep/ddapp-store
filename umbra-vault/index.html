@@ -74,7 +74,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
   <div>
     <h1><span lang="ro">Parolele tale rămân pe calculatorul tău</span><span lang="en">Your passwords stay on your computer</span></h1>
     <p><span lang="ro">Umbra Vault este un manager de parole pentru Windows. Ține conturile și notele tale secrete într-un singur seif criptat, fără cont și fără servere.</span><span lang="en">Umbra Vault is a password manager for Windows. It keeps your accounts and secret notes in a single encrypted vault, with no account and no servers.</span></p>
-    <a class="go" href="https://github.com/RibikOn-beep/umbra-vault-free/releases/latest/download/Umbra-Vault-Free-Setup.exe"><span lang="ro">Descarcă Umbra Vault Free</span><span lang="en">Download Umbra Vault Free</span></a>
+    <a class="go" href="https://github.com/RibikOn-beep/umbra-vault-free/releases/latest/download/Umbra-Vault-Free-Setup.exe"><span lang="ro">Descarcă Umbra Vault</span><span lang="en">Download Umbra Vault</span></a>
     <small><span lang="ro">Gratuit, pentru Windows 10 și 11 (64 de biți). <a href="https://github.com/RibikOn-beep/umbra-vault-free">Codul sursă e public</a>.</span><span lang="en">Free, for Windows 10 and 11 (64-bit). <a href="https://github.com/RibikOn-beep/umbra-vault-free">The source code is public</a>.</span></small>
   </div>
   <div>
@@ -128,7 +128,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
   <h2><span lang="ro">Free și Pro</span><span lang="en">Free and Pro</span></h2>
   <div class="ed">
     <div>
-      <h3>Umbra Vault Free</h3>
+      <h3>Umbra Vault</h3>
       <p style="margin-top:10px;color:var(--soft)"><span lang="ro">Tot ce ai citit mai sus, fără limită de conturi, fără reclame și fără plată. Dacă îți place, poți oferi o cafea din program.</span><span lang="en">Everything you have read above, with no limit on accounts, no ads and nothing to pay. If you like it, you can buy me a coffee from the app.</span></p>
     </div>
     <div class="pro">
@@ -179,14 +179,14 @@ $('keep').innerHTML=[
  ['Legat de calculatorul tău','Bound to your computer','Pe un calculator cu cip TPM 2.0, seiful copiat în altă parte nu se deschide doar cu parola.','On a computer with a TPM 2.0 chip, a vault copied elsewhere does not open with the password alone.'],
  ['Parola, pe un ecran separat','The password, on a separate screen','O scrii pe un ecran Windows la care celelalte programe nu ajung în mod obișnuit.','You type it on a Windows desktop that other programs do not normally reach.'],
  ['Se blochează singur','Locks by itself','După timpul ales, la Win+L și când calculatorul intră în repaus.','After the time you choose, on Win+L and when the computer goes to sleep.'],
- ['Nu se conectează la internet','Does not connect to the internet','Umbra Vault Free nu trimite și nu primește nimic.','Umbra Vault Free sends nothing and receives nothing.'],
+ ['Nu se conectează la internet','Does not connect to the internet','Umbra Vault nu trimite și nu primește nimic.','Umbra Vault sends nothing and receives nothing.'],
 ].map(([a,b,c,d])=>`<dt>${both(a,b)}</dt><dd>${both(c,d)}</dd>`).join('');
 $('pro').innerHTML=[
  ['coduri 2FA lângă cont','2FA codes next to the account'],['extensie pentru Firefox, Chrome, Edge și Brave','extension for Firefox, Chrome, Edge and Brave'],
  ['carduri, acte, rețele Wi-Fi și servere','cards, documents, Wi-Fi networks and servers'],['fișiere atașate și fișiere criptate separat','attached files and separately encrypted files'],
  ['varianta de pe stick USB','the version on a USB stick'],['stick USB ca a doua cheie','a USB stick as a second key'],
  ['verificarea parolelor slabe și compromise','checking for weak and compromised passwords'],['copii de rezervă și în al doilea loc','backup copies in a second place too'],
- ['ștergere sigură a fișierelor','secure deletion of files'],
+ ['suprascrierea fișierelor înainte de ștergere','overwriting files before deleting them'],
 ].map(([a,b])=>`<li>${both(a,b)}</li>`).join('');
 $('codes').innerHTML=[1,2,3].map(n=>`<button id="cod-${n}" aria-pressed="${n==1}"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><circle cx="15" cy="24" r="8"/><path d="M23 24h20M36 24v8M43 24v6"/></svg>${both('Codul '+n,'Code '+n)}</button>`).join('');
 const tell=()=>{const n=document.querySelectorAll('#codes [aria-pressed=true]').length;$('say').className='say'+(n>1?' ok':'');
