@@ -49,16 +49,18 @@ header b{font:400 21px UmbraUbuntu,"Segoe UI",sans-serif;margin-right:auto}
 .say{margin-top:16px;padding:16px 20px;border-radius:12px;background:#b9c3cd;font-weight:600;max-width:none}
 .say.ok{background:#12202b;color:var(--cyan)}
 .warn{margin-top:22px;font-weight:600}
-.ed{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);margin-top:36px}
-.ed ul{margin:14px 0 0;padding-left:20px;color:var(--soft)}.ed li{margin:7px 0}
-.ed .pro ul{columns:2;column-gap:40px}.ed .pro li{break-inside:avoid}
-.ed>div{border-top:1px solid var(--line);padding-top:22px}
+.cmp{width:100%;margin-top:36px;border-collapse:collapse}
+.cmp th,.cmp td{padding:13px 14px;border-bottom:1px solid var(--line);text-align:center}
+.cmp th:first-child{text-align:left;padding-left:0}.cmp thead th{font:400 20px/1.25 UmbraUbuntu,"Segoe UI",sans-serif;vertical-align:bottom}
+.cmp tbody th{font-weight:400}.cmp td{width:22%;color:var(--soft)}.cmp td svg{width:24px;height:24px;color:var(--cyan);display:block;margin:auto}
+.cmp td:last-child,.cmp th:last-child{background:#ffffff0a}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 ol{margin:28px 0 0;padding-left:24px}ol li{margin:12px 0;padding-left:6px}
 footer{background:var(--deep);padding:34px max(5vw,18px);color:var(--soft);font-size:15px}
 footer .in{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center}
 footer a{display:inline-flex;align-items:center;min-height:44px}
-@media(max-width:860px){.hero .in,.two,.ed{grid-template-columns:minmax(0,1fr)}.hero .shot{width:100%}.do{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.do,.ed .pro ul{grid-template-columns:minmax(0,1fr);columns:1}.go{width:100%;justify-content:center;text-align:center}.codes button{min-height:118px;font-size:15px}}
+@media(max-width:860px){.hero .in,.two{grid-template-columns:minmax(0,1fr)}.hero .shot{width:100%}.do{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.do{grid-template-columns:minmax(0,1fr)}.cmp th,.cmp td{padding:11px 6px}.cmp thead th{font-size:16px}.go{width:100%;justify-content:center;text-align:center}.codes button{min-height:118px;font-size:15px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -125,18 +127,9 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 </div></section>
 
 <section class="band" style="background:var(--deep)"><div class="in">
-  <h2><span lang="ro">Free și Pro</span><span lang="en">Free and Pro</span></h2>
-  <div class="ed">
-    <div>
-      <h3>Umbra Vault</h3>
-      <p style="margin-top:10px;color:var(--soft)"><span lang="ro">Tot ce ai citit mai sus, fără limită de conturi, fără reclame și fără plată. Dacă îți place, poți oferi o cafea din program.</span><span lang="en">Everything you have read above, with no limit on accounts, no ads and nothing to pay. If you like it, you can buy me a coffee from the app.</span></p>
-    </div>
-    <div class="pro">
-      <h3>Umbra Vault Pro</h3>
-      <p style="margin-top:10px;color:var(--soft)"><span lang="ro">Se pregătește și nu e încă în vânzare. Deschide același seif ca Free și are în plus:</span><span lang="en">In preparation, not on sale yet. It opens the same vault as Free and adds:</span></p>
-      <ul id="pro"></ul>
-    </div>
-  </div>
+  <h2><span lang="ro">Umbra Vault și Umbra Vault Pro</span><span lang="en">Umbra Vault and Umbra Vault Pro</span></h2>
+  <p style="margin-top:16px;color:var(--soft)"><span lang="ro">Umbra Vault e gratuit, fără limită de conturi și fără reclame. Umbra Vault Pro se pregătește și nu e încă în vânzare; deschide același seif și are mai multe funcții.</span><span lang="en">Umbra Vault is free, with no limit on accounts and no ads. Umbra Vault Pro is in preparation and not on sale yet; it opens the same vault and has more features.</span></p>
+  <table class="cmp"><thead><tr><th scope="col"><span lang="ro">Ce poți face</span><span lang="en">What you can do</span></th><th scope="col">Umbra Vault</th><th scope="col">Umbra Vault Pro</th></tr></thead><tbody id="cmp"></tbody></table>
 </div></section>
 
 <section class="band"><div class="in two" style="align-items:start">
@@ -181,13 +174,28 @@ $('keep').innerHTML=[
  ['Se blochează singur','Locks by itself','După timpul ales, la Win+L și când calculatorul intră în repaus.','After the time you choose, on Win+L and when the computer goes to sleep.'],
  ['Nu se conectează la internet','Does not connect to the internet','Umbra Vault nu trimite și nu primește nimic.','Umbra Vault sends nothing and receives nothing.'],
 ].map(([a,b,c,d])=>`<dt>${both(a,b)}</dt><dd>${both(c,d)}</dd>`).join('');
-$('pro').innerHTML=[
- ['coduri 2FA lângă cont','2FA codes next to the account'],['extensie pentru Firefox, Chrome, Edge și Brave','extension for Firefox, Chrome, Edge and Brave'],
- ['carduri, acte, rețele Wi-Fi și servere','cards, documents, Wi-Fi networks and servers'],['fișiere atașate și fișiere criptate separat','attached files and separately encrypted files'],
- ['varianta de pe stick USB','the version on a USB stick'],['stick USB ca a doua cheie','a USB stick as a second key'],
- ['verificarea parolelor slabe și compromise','checking for weak and compromised passwords'],['copii de rezervă și în al doilea loc','backup copies in a second place too'],
- ['suprascrierea fișierelor înainte de ștergere','overwriting files before deleting them'],
-].map(([a,b])=>`<li>${both(a,b)}</li>`).join('');
+const tick=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5.5 5.5L20 7"/></svg><span class="sr">${both('da','yes')}</span>`, none=`<span aria-hidden="true">–</span><span class="sr">${both('nu','no')}</span>`;
+$('cmp').innerHTML=[
+ ['Conturi și note secrete în dosare, fără limită','Accounts and secret notes in folders, with no limit',1],
+ ['Generator de parole, fraze și nume de utilizator','Password, phrase and user name generator',1],
+ ['Import din Chrome, Edge, Brave, Firefox și KeePass','Import from Chrome, Edge, Brave, Firefox and KeePass',1],
+ ['Export în KeePass sau CSV','Export to KeePass or CSV',1],
+ ['Copii de rezervă automate','Automatic backup copies',1],
+ ['Trei coduri de recuperare','Three recovery codes',1],
+ ['Legarea seifului de cipul TPM 2.0','Binding the vault to the TPM 2.0 chip',1],
+ ['Parola principală scrisă pe un ecran separat','Master password typed on a separate screen',1],
+ ['Blocare automată','Automatic locking',1],
+ ['Coduri 2FA lângă cont','2FA codes next to the account',0],
+ ['Extensie pentru Firefox, Chrome, Edge și Brave','Extension for Firefox, Chrome, Edge and Brave',0],
+ ['Carduri, acte, rețele Wi-Fi și servere','Cards, documents, Wi-Fi networks and servers',0],
+ ['Fișiere atașate și fișiere criptate separat','Attached files and separately encrypted files',0],
+ ['Varianta de pe stick USB','The version on a USB stick',0],
+ ['Stick USB ca a doua cheie','A USB stick as a second key',0],
+ ['Verificarea parolelor slabe și compromise','Checking for weak and compromised passwords',0],
+ ['Copii de rezervă și în al doilea loc','Backup copies in a second place too',0],
+ ['Suprascrierea fișierelor înainte de ștergere','Overwriting files before deleting them',0],
+ ['Completarea conturilor în alte programe','Filling in accounts in other programs',0],
+].map(([a,b,f])=>`<tr><th scope="row">${both(a,b)}</th><td>${f?tick:none}</td><td>${tick}</td></tr>`).join('');
 $('codes').innerHTML=[1,2,3].map(n=>`<button id="cod-${n}" aria-pressed="${n==1}"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><circle cx="15" cy="24" r="8"/><path d="M23 24h20M36 24v8M43 24v6"/></svg>${both('Codul '+n,'Code '+n)}</button>`).join('');
 const tell=()=>{const n=document.querySelectorAll('#codes [aria-pressed=true]').length;$('say').className='say'+(n>1?' ok':'');
  $('say').innerHTML=n>1?both('Seiful se deschide.','The vault opens.'):n?both('Un singur cod nu deschide nimic.','A single code opens nothing.'):both('Seiful e închis.','The vault is closed.')};
